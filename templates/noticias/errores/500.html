@@ -1,0 +1,4 @@
+{% extends "noticias/errores/base_error.html" %}
+{% load i18n %}
+{% block error_title %}{% translate "Something went wrong" %}{% endblock %}
+{% block error_message %}{% translate "The site could not complete that request. Please try again in a moment." %}{% endblock %}

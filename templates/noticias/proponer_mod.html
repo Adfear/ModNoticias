@@ -1,0 +1,35 @@
+{% extends "noticias/base.html" %}{% load i18n %}
+{% block content %}
+<main class="account-page suggestion-page" id="contenido">
+  <section class="account-card suggestion-card">
+    <div class="issue-label"><span>{% translate "MOD RADAR" %}</span><span>{% translate "COMMUNITY PICKS" %}</span></div>
+    <h1>{% translate "Share a mod" %}<br /><em>{% translate "with the community." %}</em></h1>
+    <p>{% translate "No account is needed. Send us a mod to consider; every suggestion is reviewed before it can appear on the site." %}</p>
+
+    {% if enviado %}
+    <p class="form-message suggestion-success" role="status">{% translate "Thanks! Your suggestion has been sent to the editors for review." %}</p>
+    {% else %}
+    <form class="account-form suggestion-form" method="post">
+      {% csrf_token %}
+      {% if form.non_field_errors %}<div class="account-errors">{{ form.non_field_errors }}</div>{% endif %}
+      <div class="suggestion-honeypot" aria-hidden="true">
+        <label for="id_fax_number">{% translate "Leave this field empty" %}</label>
+        {{ form.fax_number }}
+      </div>
+      {% for field in form %}
+        {% if field.name != "fax_number" %}
+        <div class="account-field">
+          {{ field.label_tag }}{{ field }}
+          {% if field.name == "contact_email" %}<small>{% translate "Optional. We will only use it if we need to ask you something." %}</small>{% endif %}
+          {% if field.errors %}<div class="account-errors">{{ field.errors }}</div>{% endif %}
+        </div>
+        {% endif %}
+      {% endfor %}
+      <button class="btn" type="submit">{% translate "Send suggestion" %} <span>→</span></button>
+    </form>
+    {% endif %}
+
+    <p class="account-switch suggestion-back"><a href="{% url 'noticias:mods' %}">← {% translate "Back to mods" %}</a></p>
+  </section>
+</main>
+{% endblock %}

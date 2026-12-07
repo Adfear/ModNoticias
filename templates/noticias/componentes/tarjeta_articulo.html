@@ -1,0 +1,16 @@
+<div class="col">
+  <article class="card h-100 story-card">
+    <a class="card-art" href="{{ articulo.get_absolute_url }}"
+      >{% include "noticias/componentes/portada_imagen.html" with elemento=articulo %}</a
+    >
+    <div class="card-meta">
+      <span>{{ articulo.display_category }}</span
+      ><span>{{ articulo.read_minutes }} MIN</span>
+    </div>
+    <h3><a class="card-primary-link" href="{{ articulo.get_absolute_url }}">{{ articulo.display_title }}</a></h3>
+    <p>{{ articulo.display_summary }}</p>
+    <div class="card-footer">
+      <span>{% if LANGUAGE_CODE == 'en' %}ModNoticias Editorial{% else %}Redacción ModNoticias{% endif %}</span>{% include "noticias/componentes/guardar_historia.html" %}
+    </div>
+  </article>
+</div>

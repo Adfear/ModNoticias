@@ -1,0 +1,21 @@
+{% if elemento.url_imagen %}
+<figure class="article-visual">
+  <img
+    class="article-cover-image"
+    src="{{ elemento.url_imagen }}"
+    alt="{{ elemento.display_image_alt }}"
+    loading="lazy"
+    decoding="async"
+  />
+  {% if elemento.display_image_credit %}
+  <figcaption>
+    {% if elemento.image_credit_url %}<a
+      href="{{ elemento.image_credit_url }}"
+      target="_blank"
+      rel="noopener noreferrer"
+      >{{ elemento.display_image_credit }}</a
+    >{% else %}{{ elemento.display_image_credit }}{% endif %}
+  </figcaption>
+  {% endif %}
+</figure>
+{% endif %}

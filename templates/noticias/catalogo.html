@@ -1,0 +1,35 @@
+{% extends "noticias/base.html" %} {% load i18n %}{% block content %}
+<main class="interior-main" id="contenido">
+  <section class="interior-hero">
+    <div class="issue-label">
+      <span>{{ titulo|upper }}</span
+      ><span>{% translate "DISCOVER · UNDERSTAND · SHARE" %}</span>
+    </div>
+    {% if es_mod %}
+    <h1>{% translate "Your next mod" %}<br /><em>{% translate "starts here." %}</em></h1>
+    <p>
+      {% translate "Explore community mods, total conversions and tools. Check their original sources." %}
+    </p>
+    <div class="mod-suggestion-cta">
+      <span>{% translate "Know a mod worth sharing?" %}</span>
+      <a href="{% url 'noticias:proponer_mod' %}">{% translate "Suggest a mod" %} ↗</a>
+    </div>
+    {% else %}
+    <h1>{% translate "Stories" %}<br /><em>{% translate "to keep you playing." %}</em></h1>
+    <p>{% translate "People, ideas and worlds built around video games." %}</p>
+    {% endif %}
+  </section>
+  {% include "noticias/componentes/filtros.html" %}
+  <div
+    class="story-grid archive-grid {% if es_mod %}mod-grid{% endif %} row row-cols-2 row-cols-lg-3 g-4"
+  >
+    {% for elemento in pagina %} {% if es_mod %}{% include "noticias/componentes/tarjeta_mod.html" with mod=elemento %} {% else %}{% include "noticias/componentes/tarjeta_articulo.html" with articulo=elemento %}{% endif %} {% empty %}
+    <p>
+      {% translate "No results found." %} <a href="{{ request.path }}">{% translate "Clear filters" %}</a>
+    </p>
+    {% endfor %}
+  </div>
+  <p class="collection-feedback" aria-live="polite"></p>
+  {% include "noticias/componentes/paginacion.html" %}
+</main>
+{% endblock %}

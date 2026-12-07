@@ -1,0 +1,205 @@
+{
+  "mods": {
+    "nfsu2-revived": {
+      "title": "Need for Speed Underground 2 Revived",
+      "game": "Need for Speed: Underground 2",
+      "category": "Conducción · Recompilación web",
+      "filterCategory": "Conducción",
+      "gameLabel": "NEED FOR SPEED: UNDERGROUND 2",
+      "summary": "Need for Speed: Underground 2 vuelve en una recompilación para navegador con WebAssembly y WebGPU.",
+      "description": "NFSU2 XYZ, también llamado Underground 2 Revived, recompila el código de PC del juego para ejecutarlo en el navegador con WebAssembly y WebGPU. Ofrece exploración libre y carreras online. Es un port comunitario del juego original, no un mod de contenido.",
+      "version": "Servicio en línea · consulta nfsu2.xyz",
+      "platform": "Navegador compatible con WebGPU",
+      "author": "th0mk y colaboradores",
+      "art": "nfsu2",
+      "source": "https://nfsu2.xyz/",
+      "sourceLabel": "Abrir NFSU2 XYZ ↗",
+      "sourceExtra": "https://github.com/th0mk/nfsu2-web",
+      "sourceExtraLabel": "Repositorio de código ↗",
+      "image": "https://media.whichcar.com.au/uploads/2025/02/ec2e69a6-PS2-games-nfsu2.jpg",
+      "imageAlt": "Coche de Need for Speed Underground 2 en una calle nocturna",
+      "imageCredit": "Referencia del juego original · WhichCar",
+      "imageCreditUrl": "https://www.whichcar.com.au/advice/playstation-2-turns-20-the-best-ps2-games"
+    },
+    "godfather-reborn": {
+      "title": "Godfather Reborn",
+      "game": "The Godfather: The Don’s Edition (PS3)",
+      "category": "Acción · Port nativo",
+      "filterCategory": "Acción",
+      "gameLabel": "THE GODFATHER: THE DON’S EDITION",
+      "summary": "Un port no oficial para Windows que recompila la edición de PS3 para ejecutarla de forma nativa.",
+      "description": "Godfather Reborn recompila el código de Cell de The Godfather: The Don’s Edition para x86-64 y ejecuta el juego como programa nativo de Windows con renderizado Direct3D 12. El repositorio no contiene código ni datos del juego: cada persona debe construirlo desde su propio disco. Es un port comunitario, no un mod de contenido.",
+      "version": "Consulta el estado del repositorio",
+      "platform": "Windows · Direct3D 12",
+      "author": "whompay y colaboradores",
+      "art": "godfather",
+      "source": "https://github.com/whompay/GodfatherReborn",
+      "sourceLabel": "Ver repositorio en GitHub ↗",
+      "image": "assets/stories/godfather.png",
+      "imageAlt": "Captura de The Godfather: The Don’s Edition en PS3",
+      "imageCredit": "Referencia del juego original · GameFabrique",
+      "imageCreditUrl": "https://gamefabrique.com/games/the-godfather-the-dons-edition/"
+    },
+    "age-of-the-ring": {
+      "title": "Age of the Ring",
+      "game": "The Lord of the Rings: The Battle for Middle-earth II — Rise of the Witch-king",
+      "category": "Estrategia · Conversión total",
+      "filterCategory": "Estrategia",
+      "gameLabel": "BATTLE FOR MIDDLE-EARTH II: RISE OF THE WITCH-KING",
+      "summary": "Una conversión total de BFME con once facciones, campañas, mapas y una versión ampliada de War of the Ring.",
+      "description": "Age of the Ring es una modificación independiente para Rise of the Witch-king. Añade once facciones, centenares de mapas, una campaña propia y una modalidad War of the Ring ampliada. La versión 10.0 incorporó nuevas misiones de El retorno del rey y multijugador nativo; la web oficial lista la versión 10.0.1, publicada el 9 de noviembre de 2026.",
+      "version": "10.0.1 · 9 nov 2026",
+      "platform": "PC · Rise of the Witch-king",
+      "author": "Age of the Ring Team",
+      "art": "aotr",
+      "source": "https://ageofthering.net/changelog/",
+      "sourceLabel": "Leer las notas de versión oficiales ↗",
+      "sourceExtra": "https://ageofthering.net/",
+      "sourceExtraLabel": "Web oficial ↗",
+      "image": "https://media.moddb.com/images/mods/1/23/22582/lorien_05.png",
+      "imageAlt": "Fortaleza élfica y formaciones de ejército en Age of the Ring",
+      "imageCredit": "Captura: ModDB",
+      "imageCreditUrl": "https://www.moddb.com/mods/the-horse-lords-a-total-modification-for-bfme/images/the-big-update-screenshots10"
+    },
+    "genesis": {
+      "title": "Star Wars Genesis",
+      "game": "Starfield",
+      "category": "RPG · Modlist de conversión total",
+      "filterCategory": "RPG",
+      "gameLabel": "STARFIELD",
+      "summary": "Una modlist gratuita que convierte Starfield en una aventura de rol ambientada en una galaxia propia inspirada en Star Wars.",
+      "description": "Genesis es una modlist de conversión total para Starfield. Combina misiones, facciones, localizaciones y sistemas de juego originales con contenido seleccionado de la comunidad. Se instala mediante Wabbajack; consulta la web oficial para ver requisitos y notas de versión.",
+      "version": "Consulta la web oficial",
+      "platform": "PC · requiere Starfield",
+      "author": "DeityVengy y colaboradores",
+      "art": "genesis",
+      "source": "https://genesismodlist.com/",
+      "sourceLabel": "Visitar la web oficial de Genesis ↗",
+      "sourceExtra": "https://www.nexusmods.com/starfield/mods/11114",
+      "sourceExtraLabel": "Ficha de Nexus Mods ↗",
+      "image": "https://hardzone.es/app/uploads-hardzone.es/2026/01/starfield3.jpg?quality=80&x=480",
+      "imageAlt": "Personaje de Genesis explora un asentamiento desértico de Star Wars",
+      "imageCredit": "Captura: HardZone",
+      "imageCreditUrl": "https://hardzone.es/noticias/juegos/starfield-mod-star-wars-genesis/"
+    }
+  },
+  "articles": {
+    "genesis": {
+      "category": "MODLIST · CONVERSIÓN TOTAL",
+      "title": "Starfield se convierte en una galaxia muy, muy lejana",
+      "deck": "Genesis transforma el RPG espacial de Bethesda en una experiencia de Star Wars creada por la comunidad: una galaxia nueva, campañas propias y una instalación guiada con Wabbajack.",
+      "byline": "Redacción ModNoticias · 15 nov 2026 · 5 min de lectura",
+      "art": "genesis",
+      "source": "https://genesismodlist.com/",
+      "sourceLabel": "Visitar la web oficial de Genesis ↗",
+      "image": "https://hardzone.es/app/uploads-hardzone.es/2026/01/starfield3.jpg?quality=80&x=480",
+      "imageAlt": "Personaje de Genesis explora un asentamiento desértico de Star Wars",
+      "imageCredit": "Captura: HardZone",
+      "imageCreditUrl": "https://hardzone.es/noticias/juegos/starfield-mod-star-wars-genesis/",
+      "paragraphs": [
+        "Starfield pone el espacio y las herramientas; Genesis cambia el destino del viaje. Esta conversión total, gratuita y todavía en desarrollo, propone una aventura ambientada en una galaxia inspirada en Star Wars, con identidad y trasfondo propios.",
+        "La modlist reúne contenido original del equipo —misiones, facciones, localizaciones, sistemas de juego e interfaces— con una selección de recursos de autores de la comunidad y ajustes para que todo funcione como una experiencia coherente. La web oficial destaca su enfoque de juego directo: instalar y empezar, sin pasar horas configurando cada mod por separado.",
+        "La instalación se distribuye mediante Wabbajack. Genesis no es un juego independiente: requiere Starfield y su lista de modificaciones, y el equipo sigue publicando cambios y nuevas versiones. La web publica guías de instalación, requisitos y notas de cada actualización; conviene consultarlas antes de empezar.",
+        "La versión 8.8.4.1, publicada el 27 de octubre de 2026, ajustó las recompensas del gremio de cazarrecompensas y actualizó nombres de celdas y marcadores en Nar Shaddaa, Coruscant y Dantooine. La conversión va mucho más allá de cambiar el aspecto de las naves: transforma el tono y los sistemas del juego."
+      ]
+    },
+    "cities": {
+      "category": "HISTORIAS · REPORTAJE",
+      "title": "La ciudad que nunca duerme — porque sus modders tampoco",
+      "deck": "Cómo las herramientas y creaciones de la comunidad cambian la forma de construir en Cities: Skylines.",
+      "byline": "Redacción ModNoticias · 6 min de lectura",
+      "art": "cities",
+      "image": "assets/stories/cities.jpg",
+      "imageAlt": "Imagen promocional de Cities: Skylines con su paisaje urbano",
+      "imageCredit": "Cities: Skylines · Colossal Order / Paradox Interactive",
+      "imageCreditUrl": "https://store.steampowered.com/app/255710/",
+      "paragraphs": [
+        "Cada barrio empieza con una pregunta: ¿y si aquí hubiera un tranvía? ¿Y si esta plaza se pareciera más a la de mi ciudad? Para los modders de Cities: Skylines, construir es también una forma de observar el mundo real.",
+        "Sus creaciones viajan de una partida a otra, de una comunidad a otra. Una farola puede parecer poca cosa, hasta que alguien reconoce en ella la calle donde creció.",
+        "Con el tiempo, una colección de edificios y herramientas termina pareciéndose a un archivo vivo: una forma de recordar cómo queremos habitar nuestras ciudades."
+      ]
+    },
+    "blender": {
+      "category": "HERRAMIENTAS · GUÍA",
+      "title": "De Blender al juego: el camino de tu primer objeto 3D",
+      "deck": "Una ruta amable para empezar a crear assets, equivocarte rápido y publicar algo tuyo.",
+      "byline": "Redacción ModNoticias · 9 min de lectura",
+      "art": "blender",
+      "image": "assets/stories/blender.jpg",
+      "imageAlt": "Imagen promocional de Blender, herramienta de creación 3D",
+      "imageCredit": "Blender Foundation · Steam",
+      "imageCreditUrl": "https://store.steampowered.com/app/365670/",
+      "paragraphs": [
+        "No necesitas saberlo todo antes de empezar. El primer objeto 3D puede ser una taza, una señal o una roca que encaje en tu juego favorito. Lo importante es entender el recorrido: modelar, exportar, probar y volver a ajustar.",
+        "Empieza con formas sencillas, guarda versiones pequeñas y prueba pronto el objeto dentro del juego. Los problemas se entienden mejor cuando los ves en contexto.",
+        "Esta guía recorre el proceso con herramientas gratuitas y ejercicios pequeños. El objetivo no es que salga perfecto; es que la próxima versión sea mejor."
+      ]
+    },
+    "stardew": {
+      "category": "COMUNIDAD",
+      "title": "La granja de todos: así se cuida una comunidad modder",
+      "deck": "En Stardew Valley, compartir una idea pequeña puede cambiarle el día a otro jugador.",
+      "byline": "Redacción ModNoticias · 4 min de lectura",
+      "art": "stardew",
+      "image": "assets/stories/stardew.jpg",
+      "imageAlt": "Imagen promocional de Stardew Valley",
+      "imageCredit": "Stardew Valley · ConcernedApe",
+      "imageCreditUrl": "https://store.steampowered.com/app/413150/",
+      "paragraphs": [
+        "La comunidad no se sostiene sola. Detrás de cada mod hay documentación, pruebas, respuestas amables y personas que traducen para que más jugadores puedan participar.",
+        "En comunidades como la de Stardew Valley, compartir documentación, responder dudas y traducir herramientas puede abrir la puerta a más jugadores.",
+        "Un buen primer paso puede ser tan sencillo como explicar cómo instalar una herramienta o agradecer a quien detectó un error."
+      ]
+    },
+    "retro": {
+      "category": "RETRO · ARCHIVO",
+      "title": "Antes de Steam Workshop, ya estábamos cambiando los juegos",
+      "deck": "La historia olvidada de los disquetes, los foros y la primera vez que alguien dijo: «lo hice yo».",
+      "byline": "Redacción ModNoticias · 7 min de lectura",
+      "art": "retro",
+      "image": "assets/stories/retro.jpg",
+      "imageAlt": "Imagen promocional de DOOM y DOOM II para la historia del modding",
+      "imageCredit": "DOOM + DOOM II · id Software / Bethesda",
+      "imageCreditUrl": "https://store.steampowered.com/app/2280/",
+      "paragraphs": [
+        "Antes de los instaladores con un clic, había archivos adjuntos, instrucciones escritas en foros y algún disquete que pasaba de mano en mano. El deseo era el mismo: hacer el juego un poco más nuestro.",
+        "Los tutoriales improvisados y las comunidades conectadas por módem forman parte de una cultura que hoy continúa en nuevas plataformas.",
+        "Cada archivo compartido llevaba también una invitación: prueba esto, cámbialo, y cuéntame qué hiciste."
+      ]
+    }
+  },
+  "instructions": {
+    "nfsu2-revived": {
+      "steps": [
+        "Abre nfsu2.xyz en Chrome o Firefox compatible con WebGPU.",
+        "Usa los controles y opciones del propio sitio para comenzar; no hace falta instalar una ficha de mod.",
+        "Consulta el repositorio para novedades, requisitos del navegador y notas de compatibilidad."
+      ],
+      "note": "Es una recompilación para navegador. El perfil y los guardados pueden depender del navegador y del sitio."
+    },
+    "godfather-reborn": {
+      "steps": [
+        "Lee el README y las instrucciones de compilación del repositorio.",
+        "El repositorio no incluye los datos del juego; necesitas tu propia copia de The Godfather: The Don’s Edition.",
+        "Comprueba los requisitos de compilación y compatibilidad indicados por el equipo antes de generar el port."
+      ],
+      "note": "No descargues ni distribuyas archivos del juego desde esta ficha; el repositorio indica que cada persona debe construirlo desde su propio disco."
+    },
+    "age-of-the-ring": {
+      "steps": [
+        "Consulta la página oficial para confirmar la última versión y el juego base requerido.",
+        "Usa el launcher oficial de Age of the Ring o las instrucciones de ModDB para instalar o actualizar.",
+        "Revisa los requisitos de Rise of the Witch-king y las notas de versión antes de iniciar la campaña."
+      ],
+      "note": "Consulta las notas oficiales para comprobar las últimas correcciones y requisitos."
+    },
+    "genesis": {
+      "steps": [
+        "Comprueba en genesismodlist.com los requisitos y la versión actual de Starfield.",
+        "Sigue la guía oficial de instalación mediante Wabbajack.",
+        "Lee las dependencias y notas de actualización antes de abrir la lista."
+      ],
+      "note": "Genesis es una modlist para Starfield y no funciona como juego independiente."
+    }
+  }
+}

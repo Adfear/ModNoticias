@@ -1,0 +1,101 @@
+{% load static i18n %}
+<!doctype html>
+<html lang="{{ LANGUAGE_CODE }}" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f1e9" />
+    <link rel="manifest" href="{% url 'noticias:manifiesto' %}" />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="ModNoticias · RSS"
+      href="{% url 'noticias:feed' %}"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="{% static 'assets/icons/icon-180.png' %}"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="{% static 'assets/icons/icon-32.png' %}"
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="ModNoticias" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta
+      name="description"
+      content="{% if meta_description %}{{ meta_description }}{% elif LANGUAGE_CODE == 'en' %}Discover video game mods, read community stories and organise collections by game.{% elif LANGUAGE_CODE == 'gl' %}Descubre mods de videoxogos, le historias da comunidade e organiza coleccións por xogo.{% else %}Descubre mods de videojuegos, lee historias de la comunidad y organiza tus colecciones por juego.{% endif %}"
+    />
+    <meta property="og:site_name" content="ModNoticias" />
+    <meta property="og:title" content="{{ titulo }} — ModNoticias" />
+    <meta
+      property="og:description"
+      content="{% if meta_description %}{{ meta_description }}{% elif LANGUAGE_CODE == 'en' %}Discover video game mods, read community stories and organise collections by game.{% elif LANGUAGE_CODE == 'gl' %}Descubre mods de videoxogos, le historias da comunidade e organiza coleccións por xogo.{% else %}Descubre mods de videojuegos, lee historias de la comunidad y organiza tus colecciones por juego.{% endif %}"
+    />
+    <meta property="og:type" content="{{ meta_type|default:'website' }}" />
+    <meta property="og:url" content="{{ request.build_absolute_uri }}" />
+    {% if meta_image %}<meta property="og:image" content="{{ meta_image }}" />{% endif %}
+    {% if meta_image_alt %}<meta property="og:image:alt" content="{{ meta_image_alt }}" />{% endif %}
+    <meta name="twitter:card" content="{% if meta_image %}summary_large_image{% else %}summary{% endif %}" />
+    <meta name="twitter:title" content="{{ titulo }} — ModNoticias" />
+    <meta
+      name="twitter:description"
+      content="{% if meta_description %}{{ meta_description }}{% elif LANGUAGE_CODE == 'en' %}Discover video game mods, read community stories and organise collections by game.{% elif LANGUAGE_CODE == 'gl' %}Descubre mods de videoxogos, le historias da comunidade e organiza coleccións por xogo.{% else %}Descubre mods de videojuegos, lee historias de la comunidad y organiza tus colecciones por juego.{% endif %}"
+    />
+    {% if meta_image %}<meta name="twitter:image" content="{{ meta_image }}" />{% endif %}
+    {% if preview_mode %}<meta name="robots" content="noindex, nofollow" />{% endif %}
+    <title>{{ titulo }} — ModNoticias</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=VT323&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap aporta la estructura; estilos.css conserva el tema retro. -->
+    <link
+      rel="stylesheet"
+      href="{% static 'assets/vendor/bootstrap/bootstrap.min.css' %}"
+    />
+    <link rel="stylesheet" href="{% static 'estilos.css' %}?v=33" />
+
+    <script src="{% static 'js/interfaz.js' %}?v=24" defer></script>
+    <script src="{% static 'js/biblioteca.js' %}?v=19" defer></script>
+  </head>
+  <body class="retro-theme" data-library-url="{% url 'noticias:catalogo_biblioteca' %}" data-account-library-url="{% url 'noticias:biblioteca_cuenta' %}" data-library-owner="{% if request.user.is_authenticated %}user-{{ request.user.id }}{% else %}guest{% endif %}" data-authenticated="{{ request.user.is_authenticated|yesno:'true,false' }}">
+    {% if preview_mode %}<div class="preview-banner" role="status">{% translate "Private preview — this content is not published." %}</div>{% endif %}
+    <a class="skip-link" href="#contenido">{% translate "Saltar al contenido" %}</a>
+    {% include "noticias/componentes/cabecera.html" %}
+    <div id="search-panel" class="search-panel" aria-hidden="true">
+      <form
+        action="{% if seccion == 'historias' %}{% url 'noticias:historias' %}{% else %}{% url 'noticias:mods' %}{% endif %}"
+        method="get"
+      >
+        <label for="search-input">{% translate "¿Qué te interesa?" %}</label>
+        <div class="search-field">
+          <input
+            id="search-input"
+            name="q"
+            type="search"
+            placeholder="{% translate 'Busca una historia, un mod, un juego…' %}"
+            value="{{ busqueda }}"
+          />
+          <button
+            class="search-close"
+            type="button"
+            aria-label="{% translate 'Cerrar búsqueda' %}"
+          >
+            ×
+          </button>
+          <button class="text-link" type="submit">{% translate "Buscar" %} →</button>
+        </div>
+      </form>
+    </div>
+    {% block content %}{% endblock %} {% include "noticias/componentes/pie.html" %}
+  </body>
+</html>

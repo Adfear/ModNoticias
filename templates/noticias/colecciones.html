@@ -1,0 +1,109 @@
+{% extends "noticias/base.html" %} {% load i18n %}{% block content %}
+<main class="interior-main" id="contenido">
+  <section class="interior-hero">
+    <div class="issue-label">
+      <span>{% if cuenta %}{% translate "MY SPACE" %}{% else %}{% translate "PERSONAL ARCHIVE" %}{% endif %}</span><span>{% translate "COLLECTIONS BY GAME" %}</span>
+    </div>
+    {% if cuenta %}<h1>{% blocktrans with username=request.user.username %}Hola, {{ username }}.{% endblocktrans %}<br /><em>{% translate "This is your space." %}</em></h1>{% else %}<h1>{% translate "Save ideas," %}<br /><em>{% translate "not files." %}</em></h1>{% endif %}
+    <p>
+      {% if cuenta %}{% translate "Your favourites, collections and saved stories sync with your account. ModNoticias links to the original sources; it does not download or store mods." %}{% else %}{% translate "Create a list for each game and gather the mods you want to try. Save stories to read later. ModNoticias links to the original sources; it does not download or store mods." %}{% endif %}
+    </p>
+    {% if cuenta %}<form method="post" action="{% url 'noticias:salir' %}">{% csrf_token %}<button class="text-link account-logout" type="submit">{% translate "Sign out" %} →</button></form>{% endif %}
+  </section>
+  <div class="radar-note">
+      <strong>{% if cuenta %}{% translate "SYNCED" %}{% else %}{% translate "YOUR LIBRARY" %}{% endif %}</strong
+    ><span>{% if cuenta %}{% translate "Your library is saved to your account and available wherever you sign in." %} <span data-account-sync-status role="status">{% translate "Connecting to your account…" %}</span>{% else %}{% translate "Collections, favourites and saved stories stay in this browser. Each device has its own library." %}{% endif %}</span>
+  </div>
+  {% if cuenta %}<section class="account-profile">
+    <div><span class="eyebrow">{% translate "ACCOUNT DETAILS" %}</span><h2>{% translate "Recovery email" %}</h2><p>{% translate "Use an email address you can access to reset your password." %}</p></div>
+    <form class="account-form" method="post">{% csrf_token %}<div class="account-field">{{ email_form.email.label_tag }}{{ email_form.email }}{% if email_form.email.errors %}<div class="account-errors">{{ email_form.email.errors }}</div>{% endif %}</div><button class="btn" type="submit">{% translate "Save email" %} →</button>{% if request.GET.email_saved %}<p class="form-message" role="status">{% translate "Email saved." %}</p>{% endif %}</form>
+    <a class="account-profile-help" href="{% url 'noticias:recuperar_contrasena' %}">{% translate "Forgot your password?" %}</a>
+  </section>{% endif %}
+  {% if not request.user.is_authenticated %}<div class="account-prompt"><span>{% translate "Want to keep your library on other devices?" %}</span><a class="text-link" href="{% url 'noticias:registro' %}">{% translate "Create a free account" %} →</a><a class="text-link" href="{% url 'noticias:acceso' %}">{% translate "I already have an account" %} ↗</a></div>{% endif %}
+  <section class="library-tools" aria-labelledby="library-tools-title">
+    <div>
+      <span class="eyebrow">{% translate "PORTABLE LIBRARY" %}</span>
+      <h2 id="library-tools-title">{% translate "Back up or move your library" %}</h2>
+      <p>{% translate "Export your collections, favourites and saved stories to a JSON file, or merge a previous backup into this library." %}</p>
+    </div>
+    <div class="library-tools-actions">
+      <button class="btn" type="button" data-library-export disabled>{% translate "Download backup" %} ↓</button>
+      <button class="btn btn-secondary" type="button" data-library-import-button disabled>{% translate "Import and merge" %} ↑</button>
+      <input id="library-import-file" type="file" accept=".json,application/json" data-library-import hidden />
+    </div>
+    <p class="library-tools-feedback" data-library-tools-feedback role="status" aria-live="polite"></p>
+  </section>
+  <section class="collection-create">
+    <div>
+      <span class="eyebrow">{% translate "NEW COLLECTION" %}</span>
+      <h2>{% translate "Start with a game" %}</h2>
+      <p>
+        {% translate "Collections gather links and information; they do not download files." %}
+      </p>
+    </div>
+    <form class="collection-form">
+      <label for="collection-name">{% translate "Collection name" %}</label
+      ><input
+        class="form-control"
+        id="collection-name"
+        name="name"
+        required
+        maxlength="60"
+        placeholder="{% translate 'For example, My Skyrim' %}"
+      /><label for="collection-game">{% translate "Video game" %}</label
+      ><select class="form-select" id="collection-game" name="game" required>
+        <option value="">{% translate "Choose a game" %}</option>
+        {% for juego in juegos %}
+        <option value="{{ juego.title }}">{{ juego.display_title }}</option>
+        {% endfor %}</select
+      ><button class="btn" type="submit">{% translate "Create collection" %} <span>→</span></button>
+      <p class="form-message" aria-live="polite"></p>
+    </form>
+  </section>
+  <section class="collection-results">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">{% translate "YOUR LIBRARY" %}</span>
+        <h2>{% translate "My collections" %} <span>↘</span></h2>
+      </div>
+      <a href="{% url 'noticias:mods' %}" class="text-link"
+        >{% translate "Browse mods" %} <span>→</span></a
+      >
+    </div>
+    <div class="collection-list" data-collection-list></div>
+    <div class="collection-empty" data-collection-empty>
+      {% translate "You have no collections yet. Start with a game or add a mod from the catalogue." %}
+    </div>
+  </section>
+  <section class="collection-results saved-stories-section">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">{% translate "READ LATER" %}</span>
+        <h2>
+          {% translate "Saved stories" %}
+          <span data-saved-story-count>{% translate "0 stories" %}</span>
+        </h2>
+      </div>
+      <a href="{% url 'noticias:historias' %}" class="text-link"
+        >{% translate "Browse stories" %} <span>→</span></a
+      >
+    </div>
+    <div class="saved-story-list" data-saved-stories></div>
+    <div class="collection-empty" data-saved-stories-empty>
+      {% translate "You have not saved any stories yet. Save one from the home page, the archive or a story itself." %}
+    </div>
+  </section>
+  <section class="collection-results favorites-section">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">{% translate "QUICK ACCESS" %}</span>
+        <h2>{% translate "Favourites" %} <span>☆</span></h2>
+      </div>
+    </div>
+    <div class="favorite-mod-list" data-mod-favorites></div>
+    <div class="collection-empty" data-favorites-empty>
+      {% translate "You have not marked any mods as favourites yet." %}
+    </div>
+  </section>
+</main>
+{% endblock %}

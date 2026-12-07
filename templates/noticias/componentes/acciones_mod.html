@@ -1,0 +1,12 @@
+{% load i18n %}
+<button
+  class="favorite-toggle"
+  type="button"
+  data-toggle-mod-favorite="{{ mod.slug }}"
+  aria-label="{% translate 'Save to favourites' %}"
+>
+  ☆ {% translate "Favourite" %}
+</button>
+<button class="collection-add" type="button" data-add-mod="{{ mod.slug }}">
+  ＋ {% translate "Add to collection" %}
+</button>

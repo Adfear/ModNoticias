@@ -1,0 +1,11 @@
+{% extends "noticias/base.html" %}{% load i18n %}
+{% block content %}
+<main class="account-page" id="contenido">
+  <section class="account-card">
+    <div class="issue-label"><span>{% translate "MY SPACE" %}</span><span>{% translate "PASSWORD UPDATED" %}</span></div>
+    <h1>{% translate "All set." %}<br /><em>{% translate "Welcome back." %}</em></h1>
+    <p>{% translate "Your password has been changed. Sign in to open your library." %}</p>
+    <a class="text-link" href="{% url 'noticias:acceso' %}">{% translate "Sign in" %} →</a>
+  </section>
+</main>
+{% endblock %}

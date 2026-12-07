@@ -1,0 +1,22 @@
+{% load static i18n %}
+<footer class="site-footer" id="archivo">
+  <a
+    class="wordmark footer-wordmark"
+    href="{% url 'noticias:inicio' %}"
+    aria-label="{% translate 'ModNoticias, inicio' %}"
+    ><img
+      class="wordmark-art"
+      src="{% static 'assets/logo-modnoticias.svg' %}"
+      alt=""
+  /></a>
+  <p>{% translate "Mods, for discovering without the hassle." %} <span>© ModNoticias {% now "Y" %}</span></p>
+  <div>
+    <a href="{% url 'noticias:historias' %}">{% translate "Stories" %}</a
+    ><a href="{% url 'noticias:colecciones' %}">{% translate "My collection" %}</a
+    ><a href="{% url 'noticias:creadores' %}">{% translate "Creators" %}</a
+    ><a href="{% url 'noticias:proponer_mod' %}">{% translate "Suggest a mod" %}</a
+    ><a href="{% url 'noticias:mods' %}">{% translate "Mod radar" %} ↗</a
+    ><a href="{% url 'noticias:feed' %}">{% translate "Follow via RSS" %} ↗</a
+    ><a href="{% url 'noticias:privacidad' %}">{% translate "Privacy and storage" %}</a>
+  </div>
+</footer>

@@ -1,0 +1,165 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "¿Qué te interesa?"
+msgstr "What are you interested in?"
+
+msgid "Buscar"
+msgstr "Search"
+
+msgid "Saltar al contenido"
+msgstr "Skip to content"
+
+msgid "Busca una historia, un mod, un juego…"
+msgstr "Search for a story, mod or game…"
+
+msgid "Cerrar búsqueda"
+msgstr "Close search"
+
+msgid "Edición 001"
+msgstr "Issue 001"
+
+msgid "Mods para descubrir"
+msgstr "Mods to discover"
+
+msgid "Crear cuenta"
+msgstr "Create account"
+
+msgid "La cultura del mod, en primer plano"
+msgstr "Mod culture, in the spotlight"
+
+msgid "Abrir menú"
+msgstr "Open menu"
+
+msgid "Cerrar menú"
+msgstr "Close menu"
+
+msgid "Share this page"
+msgstr "Share this page"
+
+msgid "Follow via RSS"
+msgstr "Follow via RSS"
+
+msgid "ModNoticias — Publicaciones recientes"
+msgstr "ModNoticias — Recent publications"
+
+msgid "Mods, reportajes y relatos sobre la cultura de los videojuegos."
+msgstr "Mods, features and stories about video game culture."
+
+msgid "Mods mentioned in this story"
+msgstr "Mods mentioned in this story"
+
+msgid "Open the mod page"
+msgstr "Open the mod page"
+
+msgid "Link copied"
+msgstr "Link copied"
+
+msgid "Could not share this link."
+msgstr "Could not share this link."
+
+msgid "ModNoticias, inicio"
+msgstr "ModNoticias, home"
+
+msgid "Mods, para descubrir sin líos."
+msgstr "Mods to discover, without the fuss."
+
+msgid "Abrir búsqueda"
+msgstr "Open search"
+
+msgid "Cambiar tema"
+msgstr "Change theme"
+
+msgid "Modo noche"
+msgstr "Dark mode"
+
+msgid "Modo claro"
+msgstr "Light mode"
+
+msgid "Cambiar a español"
+msgstr "Switch to Spanish"
+
+msgid "Secciones"
+msgstr "Sections"
+
+msgid "Portada"
+msgstr "Home"
+
+msgid "Historias"
+msgstr "Stories"
+
+msgid "Mods"
+msgstr "Mods"
+
+msgid "Mi espacio"
+msgstr "My space"
+
+msgid "Mi colección"
+msgstr "My collection"
+
+msgid "Entrar"
+msgstr "Sign in"
+
+msgid "Creadores"
+msgstr "Creators"
+
+msgid "MODS · CULTURA · COMUNIDAD"
+msgstr "MODS · CULTURE · COMMUNITY"
+
+msgid "Hola, %(username)s."
+msgstr "Hello, %(username)s."
+
+msgid "COMUNIDAD / APOYO"
+msgstr "COMMUNITY / SUPPORT"
+
+msgid "¿Te gusta ModNoticias?"
+msgstr "Enjoying ModNoticias?"
+
+msgid "Ayúdanos a seguir."
+msgstr "Help us keep going."
+
+msgid "Tu apoyo nos ayuda a crear nuevas historias y mantener el proyecto independiente."
+msgstr "Your support helps us tell more stories and keep the project independent."
+
+msgid "APOYA EL PROYECTO"
+msgstr "SUPPORT THE PROJECT"
+
+msgid "SÍGUENOS"
+msgstr "FOLLOW US"
+
+msgid "Próximamente"
+msgstr "Coming soon"
+
+msgid "PORTABLE LIBRARY"
+msgstr "PORTABLE LIBRARY"
+
+msgid "Back up or move your library"
+msgstr "Back up or move your library"
+
+msgid "Export your collections, favourites and saved stories to a JSON file, or merge a previous backup into this library."
+msgstr "Export your collections, favourites and saved stories to a JSON file, or merge a previous backup into this library."
+
+msgid "Download backup"
+msgstr "Download backup"
+
+msgid "Import and merge"
+msgstr "Import and merge"
+
+msgid "Filter by game"
+msgstr "Filter by game"
+
+msgid "All games"
+msgstr "All games"
+
+msgid "Library backups are downloaded to your device and are never uploaded by the export action. The JSON file contains your collection names and saved item IDs; keep it private."
+msgstr "Library backups are downloaded to your device and are never uploaded by the export action. The JSON file contains your collection names and saved item IDs; keep it private."
+
+msgid "More mods like this"
+msgstr "More mods like this"
+
+msgid "Print or save as PDF"
+msgstr "Print or save as PDF"

@@ -1,0 +1,23 @@
+{% extends "noticias/base.html" %}{% load i18n %}
+{% block content %}
+<main class="account-page" id="contenido">
+  <section class="account-card">
+    <div class="issue-label"><span>{% translate "MY SPACE" %}</span><span>{% translate "FREE ACCOUNT" %}</span></div>
+    <h1>{% translate "Your library," %}<br /><em>{% translate "with you." %}</em></h1>
+    <p>{% translate "Save mods and stories to an account and access your library across devices." %}</p>
+    <form class="account-form" method="post">
+      {% csrf_token %}
+      {% if form.non_field_errors %}<div class="account-errors">{{ form.non_field_errors }}</div>{% endif %}
+      {% for field in form %}
+      <div class="account-field">
+        {{ field.label_tag }}{{ field }}
+        {% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}
+        {% if field.errors %}<div class="account-errors">{{ field.errors }}</div>{% endif %}
+      </div>
+      {% endfor %}
+      <button class="btn" type="submit">{% translate "Create account" %} <span>→</span></button>
+    </form>
+    <p class="account-switch">{% translate "Already have an account?" %} <a href="{% url 'noticias:acceso' %}">{% translate "Sign in here" %} →</a></p>
+  </section>
+</main>
+{% endblock %}

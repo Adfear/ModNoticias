@@ -1,0 +1,38 @@
+{% load i18n %}
+<form method="get" class="story-controls" role="search">
+  <div class="search-field">
+    <input
+      type="search"
+      name="q"
+      value="{{ busqueda }}"
+      placeholder="{% translate 'Search' %} {{ titulo|lower }}"
+      aria-label="{% translate 'Search' %} {{ titulo|lower }}"
+    /><button class="btn filter-button" type="submit">{% translate "Search" %}</button>
+  </div>
+  <select
+    name="category"
+    class="form-select catalog-category"
+    aria-label="{% translate 'Filter by category' %}"
+  >
+    <option value="">{% translate "All categories" %}</option>
+    {% for elemento in categorias %}
+    <option value="{{ elemento.clave_categoria }}" {% if categoria == elemento.clave_categoria %}selected{% endif %}>
+      {{ elemento.etiqueta_categoria }}
+    </option>
+    {% endfor %}
+  </select>
+  {% if es_mod %}
+  <select
+    name="game"
+    class="form-select catalog-category"
+    aria-label="{% translate 'Filter by game' %}"
+  >
+    <option value="">{% translate "All games" %}</option>
+    {% for juego in juegos %}
+    <option value="{{ juego.pk }}" {% if videojuego == juego.pk|stringformat:'s' %}selected{% endif %}>
+      {{ juego.display_title }}
+    </option>
+    {% endfor %}
+  </select>
+  {% endif %}
+</form>

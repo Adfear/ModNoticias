@@ -1,0 +1,14 @@
+{% if elemento.url_imagen %}
+<img
+  class="story-cover-image"
+  src="{{ elemento.url_imagen }}"
+  alt="{{ elemento.display_image_alt }}"
+  loading="lazy"
+  decoding="async"
+  width="460"
+  height="215"
+/>
+{% if elemento.display_image_credit %}<span class="story-image-credit"
+  >{{ elemento.display_image_credit }}</span
+>{% endif %} {% endif %}
+{% if not elemento.url_imagen %}<span class="card-image-placeholder" aria-hidden="true">✳</span>{% endif %}

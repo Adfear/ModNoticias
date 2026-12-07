@@ -1,0 +1,42 @@
+{% extends "noticias/base.html" %} {% load i18n %}{% block content %}
+<main class="article-layout" id="contenido">
+  <a class="article-back" href="{% url 'noticias:historias' %}"
+    >← {% translate "Back to stories" %}</a
+  >
+  <article class="article-detail">
+    <div class="article-category">{{ articulo.display_category }}</div>
+    <h1>{{ articulo.display_title }}</h1>
+    <p class="article-deck">{{ articulo.display_summary }}</p>
+    <div class="article-byline">
+      <span>{{ articulo.display_byline }}</span>{% include "noticias/componentes/guardar_historia.html" %}
+    </div>
+    {% include "noticias/componentes/imagen.html" with elemento=articulo %}
+    <div class="article-body">{{ articulo.display_body|linebreaks }}</div>
+    {% if articulo.source %}
+    <div class="article-endnote">
+      <a href="{{ articulo.source }}" target="_blank" rel="noopener noreferrer"
+        >{% translate "Read the original source" %} ↗</a
+      >
+    </div>
+    {% endif %}
+    <section class="article-related">
+      {% if mods_relacionados %}
+      <h2>{% translate "Mods mentioned in this story" %}</h2>
+      <div class="related-mod-list">
+        {% for mod in mods_relacionados %}
+          {% include "noticias/componentes/mod_relacionado.html" %}
+        {% endfor %}
+      </div>
+      {% else %}
+      <h2>{% translate "More to discover" %}</h2>
+      {% endif %}
+      <a class="related-mod-catalog" href="{% url 'noticias:mods' %}">{% translate "Explore the mod radar" %} →</a>
+    </section>
+    {% if not preview_mode %}
+      {% include "noticias/componentes/reportar_ficha.html" %}
+      {% include "noticias/componentes/compartir_pagina.html" %}
+      {% include "noticias/componentes/imprimir_pagina.html" %}
+    {% endif %}
+  </article>
+</main>
+{% endblock %}

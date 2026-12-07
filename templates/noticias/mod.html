@@ -1,0 +1,96 @@
+{% extends "noticias/base.html" %} {% load i18n %}{% block content %}
+<main class="mod-detail-page" id="contenido">
+  <a class="article-back" href="{% url 'noticias:mods' %}">← {% translate "Back to the catalogue" %}</a>
+  <article class="mod-detail">
+    <div class="mod-detail-cover">
+      {% if mod.url_imagen %}
+      <img
+        class="mod-detail-cover-image"
+        src="{{ mod.url_imagen }}"
+        alt="{{ mod.display_image_alt }}"
+        fetchpriority="high"
+        decoding="async"
+      />
+      {% else %}<div class="mod-detail-cover-placeholder" aria-hidden="true">✳</div>{% endif %}
+      <span class="art-index">{{ mod.display_category }}</span>
+    </div>
+    <div class="mod-detail-heading">
+      <div class="eyebrow">{{ mod.display_game }}</div>
+      <h1>{{ mod.display_title }}</h1>
+      <p class="mod-deck">{{ mod.display_summary }}</p>
+      <div class="mod-byline">
+        <span>{{ mod.display_creator }}</span>
+        <div>{% include "noticias/componentes/acciones_mod.html" %}</div>
+      </div>
+      <p class="collection-feedback" aria-live="polite"></p>
+    </div>
+    <div class="mod-facts">
+      <div><span>{% translate "VIDEO GAME" %}</span><strong>{{ mod.display_game }}</strong></div>
+      <div><span>{% translate "VERSION" %}</span><strong>{{ mod.display_version }}</strong></div>
+      <div><span>{% translate "PLATFORM" %}</span><strong>{{ mod.display_platform }}</strong></div>
+      <div><span>{% translate "TYPE" %}</span><strong>{{ mod.display_category }}</strong></div>
+      <div>
+        <span>{% translate "CREATOR" %}</span><strong>{{ mod.display_creator }}</strong>
+      </div>
+      <div>
+        <span>{% translate "ORIGINAL SOURCE" %}</span
+        ><a href="{{ mod.source }}" target="_blank" rel="noopener noreferrer"
+          >{{ mod.dominio_fuente }}</a
+        >
+      </div>
+    </div>
+    <section class="mod-detail-section">
+      <h2>{% translate "About this mod" %}</h2>
+      {{ mod.display_description|linebreaks }}
+    </section>
+    {% if mod.url_imagen %}<section class="mod-detail-section">
+      <h2>{% translate "Featured image" %}</h2>
+      {% include "noticias/componentes/imagen.html" with elemento=mod %}
+    </section>{% endif %}
+    <section class="mod-detail-section">
+      <h2>{% translate "Getting started" %}</h2>
+      <ol class="install-steps">
+        {% for step in mod.pasos_instalacion %}
+        <li>{{ step }}</li>
+        {% empty %}
+        <li>{% translate "Check the installation guide at the original source." %}</li>
+        {% endfor %}
+      </ol>
+      {% if mod.display_installation_note %}
+      <p class="source-warning">{{ mod.display_installation_note }}</p>
+      {% endif %}
+    </section>
+    <section class="mod-links">
+      <h2>{% translate "Reference links" %}</h2>
+      <p>
+        <a href="{{ mod.source }}" target="_blank" rel="noopener noreferrer"
+          >{% translate "Visit the original source" %} ↗</a
+        >
+      </p>
+      {% if mod.source_extra %}
+      <p>
+        <a
+          href="{{ mod.source_extra }}"
+          target="_blank"
+          rel="noopener noreferrer"
+          >{{ mod.display_source_extra_label }}</a
+        >
+      </p>
+      {% endif %}
+      <p>
+        {% translate "ModNoticias does not host or distribute files. Downloads are provided by the linked sources." %}
+      </p>
+    </section>
+    {% if mods_relacionados %}<section class="article-related mod-related">
+      <h2>{% translate "More mods like this" %}</h2>
+      <div class="related-mod-list">{% for mod in mods_relacionados %}{% include "noticias/componentes/mod_relacionado.html" %}{% endfor %}</div>
+      <a class="related-mod-catalog" href="{% url 'noticias:mods' %}">{% translate "Explore the mod radar" %} →</a>
+    </section>{% endif %}
+    {% if not preview_mode %}
+      {% include "noticias/componentes/reportar_ficha.html" %}
+      {% include "noticias/componentes/compartir_pagina.html" %}
+      {% include "noticias/componentes/imprimir_pagina.html" %}
+    {% endif %}
+  </article>
+</main>
+{% endblock %}

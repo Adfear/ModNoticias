@@ -1,0 +1,11 @@
+{% extends "noticias/base.html" %}{% load i18n %}
+{% block content %}
+<main class="account-page" id="contenido">
+  <section class="account-card">
+    <div class="issue-label"><span>{% translate "MY SPACE" %}</span><span>{% translate "CHECK YOUR EMAIL" %}</span></div>
+    <h1>{% translate "Reset link" %}<br /><em>{% translate "prepared." %}</em></h1>
+    <p>{% translate "If an account uses that email address, Django has generated a reset link. In this local demo, find it in the server console." %}</p>
+    <p class="account-switch"><a href="{% url 'noticias:acceso' %}">← {% translate "Back to sign in" %}</a></p>
+  </section>
+</main>
+{% endblock %}

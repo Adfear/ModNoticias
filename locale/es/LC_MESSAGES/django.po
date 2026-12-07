@@ -1,0 +1,843 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Switch to English"
+msgstr "Cambiar a inglés"
+
+msgid "Follow via RSS"
+msgstr "Seguir por RSS"
+
+msgid "ModNoticias — Publicaciones recientes"
+msgstr "ModNoticias — Publicaciones recientes"
+
+msgid "Mods, reportajes y relatos sobre la cultura de los videojuegos."
+msgstr "Mods, reportajes y relatos sobre la cultura de los videojuegos."
+
+msgid "Mods mentioned in this story"
+msgstr "Mods mencionados en esta historia"
+
+msgid "Open the mod page"
+msgstr "Abrir la ficha del mod"
+
+msgid "Share this page"
+msgstr "Compartir esta página"
+
+msgid "Link copied"
+msgstr "Enlace copiado"
+
+msgid "Could not share this link."
+msgstr "No se pudo compartir el enlace."
+
+msgid "SYSTEM NOTE"
+msgstr "AVISO DEL SISTEMA"
+
+msgid "Return home"
+msgstr "Volver a portada"
+
+msgid "Reference"
+msgstr "Referencia"
+
+msgid "Page not found"
+msgstr "No encontramos esta página"
+
+msgid "The address may be incorrect or the page may have moved."
+msgstr "Puede que la dirección no sea correcta o que la página se haya movido."
+
+msgid "Request could not be processed"
+msgstr "No se pudo procesar la solicitud"
+
+msgid "Check the information and try again."
+msgstr "Revisa la información e inténtalo de nuevo."
+
+msgid "Access restricted"
+msgstr "Acceso restringido"
+
+msgid "You do not have permission to open this page."
+msgstr "No tienes permiso para abrir esta página."
+
+msgid "Something went wrong"
+msgstr "Algo ha salido mal"
+
+msgid "The site could not complete that request. Please try again in a moment."
+msgstr "La web no ha podido completar la solicitud. Vuelve a intentarlo dentro de un momento."
+
+msgid "Search"
+msgstr "Buscar"
+
+msgid "Filter by category"
+msgstr "Filtrar por categoría"
+
+msgid "All categories"
+msgstr "Todas las categorías"
+
+msgid "Previous"
+msgstr "Anterior"
+
+msgid "Next"
+msgstr "Siguiente"
+
+msgid "Page"
+msgstr "Página"
+
+msgid "of"
+msgstr "de"
+
+msgid "Archive pages"
+msgstr "Páginas del archivo"
+
+msgid "Back to stories"
+msgstr "Volver a las historias"
+
+msgid "Read the original source"
+msgstr "Consultar la fuente original"
+
+msgid "More to discover"
+msgstr "Más por descubrir"
+
+msgid "Explore the mod radar"
+msgstr "Explora el radar de mods"
+
+msgid "slide"
+msgstr "diapositiva"
+
+msgid "Read"
+msgstr "Leer"
+
+msgid "Read publication"
+msgstr "Leer publicación"
+
+msgid "Latest publications"
+msgstr "Últimas publicaciones"
+
+msgid "Previous publication"
+msgstr "Publicación anterior"
+
+msgid "Next publication"
+msgstr "Siguiente publicación"
+
+msgid "Choose a publication"
+msgstr "Elegir publicación"
+
+msgid "Choose how to explore ModNoticias"
+msgstr "Elige cómo explorar ModNoticias"
+
+msgid "Show"
+msgstr "Mostrar"
+
+msgid "carousel"
+msgstr "carrusel"
+
+msgid "THE LATEST FROM MODNOTICIAS"
+msgstr "LO ÚLTIMO DE MODNOTICIAS"
+
+msgid "Publications"
+msgstr "Publicaciones"
+
+msgid "Explore the radar"
+msgstr "Explorar el radar"
+
+msgid "New publications are on the way."
+msgstr "Estamos preparando nuevas publicaciones."
+
+msgid "YOUR NEXT PLAYTHROUGH"
+msgstr "TU SIGUIENTE PARTIDA"
+
+msgid "There is always another way to play."
+msgstr "Siempre hay otra forma de jugar."
+
+msgid "Stories, mods and people changing the games you love."
+msgstr "Noticias, mods y personas que cambian tus juegos favoritos."
+
+msgid "DISCOVER"
+msgstr "DESCUBRE"
+
+msgid "Find your next mod"
+msgstr "Encuentra tu próximo mod"
+
+msgid "Browse the catalogue and check the original sources."
+msgstr "Explora el catálogo y consulta sus fuentes originales."
+
+msgid "SAVE"
+msgstr "GUARDA"
+
+msgid "Make room in your collection"
+msgstr "Haz sitio en tu colección"
+
+msgid "Collect favourite mods and stories to read later."
+msgstr "Reúne mods favoritos e historias para leer después."
+
+msgid "MEET"
+msgstr "CONOCE"
+
+msgid "Behind every change"
+msgstr "Detrás de cada cambio"
+
+msgid "Meet the teams keeping modding alive."
+msgstr "Acércate a los equipos que mantienen vivo el modding."
+
+msgid "THE MODNOTICIAS RADAR"
+msgstr "EL RADAR DE MODNOTICIAS"
+
+msgid "Featured mods"
+msgstr "Mods destacados"
+
+msgid "View the full catalogue"
+msgstr "Ver catálogo completo"
+
+msgid "Community mods and total conversions, with links to their original sources."
+msgstr "Mods y conversiones de la comunidad, con acceso a sus fuentes originales."
+
+msgid "THE WORLD OF MODDING, AT YOUR PACE"
+msgstr "EL MUNDO MODDING, SIN PRISA"
+
+msgid "From the inside"
+msgstr "Desde dentro"
+
+msgid "Read all stories"
+msgstr "Ver todas las historias"
+
+msgid "A NOTE FROM THE EDITORS"
+msgstr "UNA NOTA DE REDACCIÓN"
+
+msgid "Mods open"
+msgstr "Los mods abren"
+
+msgid "new paths."
+msgstr "nuevos caminos."
+
+msgid "We also want to tell the stories of someone fixing a bug at three in the morning, a translation made with care, and the mod that brought you back to a game. ModNoticias brings those creations closer to the people who want to try them."
+msgstr "También queremos hablar de quien arregló aquel bug a las tres de la mañana, de la traducción hecha con cariño y del mod que te hizo volver a jugar. ModNoticias acerca esas creaciones a quienes quieren probarlas."
+
+msgid "Explore our stories"
+msgstr "Explora nuestras historias"
+
+msgid "MARGIN NOTE"
+msgstr "NOTA AL MARGEN"
+
+msgid "Games change when someone dares to ask: what if…"
+msgstr "Los juegos cambian cuando alguien se atreve a preguntar qué pasaría si…"
+
+msgid "EDITOR'S NOTEBOOK"
+msgstr "CUADERNO DE REDACCIÓN"
+
+msgid "THE ModNoticias ARCHIVE"
+msgstr "EL ARCHIVO DE ModNoticias"
+
+msgid "A good story."
+msgstr "Una buena historia."
+
+msgid "Always worth revisiting."
+msgstr "Siempre invita a volver."
+
+msgid "Features, guides and chronicles about modding culture."
+msgstr "Reportajes, guías y crónicas para descubrir la cultura del modding."
+
+msgid "Explore stories about games, communities and tools that keep modding alive."
+msgstr "Explora historias sobre videojuegos, comunidades y herramientas que mantienen vivo el modding."
+
+msgid "Visit the archive"
+msgstr "Visitar el archivo"
+
+msgid "DISCOVER · UNDERSTAND · SHARE"
+msgstr "DESCUBRIR · ENTENDER · COMPARTIR"
+
+msgid "Your next mod"
+msgstr "Tu próximo mod"
+
+msgid "starts here."
+msgstr "empieza aquí."
+
+msgid "Explore community mods, total conversions and tools. Check their original sources."
+msgstr "Explora mods, conversiones y herramientas de la comunidad. Consulta sus fuentes originales."
+
+msgid "Stories"
+msgstr "Historias"
+
+msgid "to keep you playing."
+msgstr "para seguir jugando."
+
+msgid "People, ideas and worlds built around video games."
+msgstr "Personas, ideas y mundos creados alrededor de los videojuegos."
+
+msgid "No results found."
+msgstr "No encontramos resultados."
+
+msgid "Clear filters"
+msgstr "Borrar filtros"
+
+msgid "PEOPLE WHO CREATE"
+msgstr "GENTE QUE HACE"
+
+msgid "COMMUNITY"
+msgstr "COMUNIDAD"
+
+msgid "Games are also"
+msgstr "El juego también"
+
+msgid "shaped by their creators."
+msgstr "lo hacen ellos."
+
+msgid "Meet the teams expanding and transforming video games."
+msgstr "Conoce a los equipos que amplían y transforman videojuegos."
+
+msgid "CREATORS"
+msgstr "CREADORES"
+
+msgid "Explore their work"
+msgstr "Conoce su trabajo"
+
+msgid "More creators coming soon."
+msgstr "Pronto conocerás a más creadores."
+
+msgid "MY SPACE"
+msgstr "MI ESPACIO"
+
+msgid "COLLECTIONS BY GAME"
+msgstr "COLECCIONES POR JUEGO"
+
+msgid "PERSONAL ARCHIVE"
+msgstr "ARCHIVO PERSONAL"
+
+msgid "Hello, %(username)s."
+msgstr "Hola, %(username)s."
+
+msgid "This is your space."
+msgstr "Este es tu espacio."
+
+msgid "Save ideas,"
+msgstr "Guarda ideas,"
+
+msgid "not files."
+msgstr "no archivos."
+
+msgid "Your favourites, collections and saved stories sync with your account. ModNoticias links to the original sources; it does not download or store mods."
+msgstr "Tus favoritos, colecciones y lecturas guardadas se sincronizan con tu cuenta. ModNoticias enlaza con las fuentes originales; no descarga ni almacena mods."
+
+msgid "Create a list for each game and gather the mods you want to try. Save stories to read later. ModNoticias links to the original sources; it does not download or store mods."
+msgstr "Crea una lista para cada videojuego y reúne los mods que quieres probar. Guarda historias para después. ModNoticias enlaza con las fuentes originales; no descarga ni almacena mods."
+
+msgid "Sign out"
+msgstr "Cerrar sesión"
+
+msgid "SYNCED"
+msgstr "SINCRONIZADA"
+
+msgid "YOUR LIBRARY"
+msgstr "TU BIBLIOTECA"
+
+msgid "Your library is saved to your account and available wherever you sign in."
+msgstr "Tu biblioteca se guarda en tu cuenta y está disponible en los dispositivos donde inicies sesión."
+
+msgid "Connecting to your account…"
+msgstr "Conectando con tu cuenta…"
+
+msgid "Collections, favourites and saved stories stay in this browser. Each device has its own library."
+msgstr "Las colecciones, los favoritos y las historias guardadas se conservan en este navegador. Cada dispositivo mantiene su propia biblioteca."
+
+msgid "Want to keep your library on other devices?"
+msgstr "¿Quieres conservar tu biblioteca en otros dispositivos?"
+
+msgid "Create a free account"
+msgstr "Crear una cuenta gratis"
+
+msgid "I already have an account"
+msgstr "Ya tengo cuenta"
+
+msgid "NEW COLLECTION"
+msgstr "NUEVA COLECCIÓN"
+
+msgid "Start with a game"
+msgstr "Empieza por un juego"
+
+msgid "Collections gather links and information; they do not download files."
+msgstr "Las colecciones reúnen enlaces e información; no descargan archivos."
+
+msgid "Collection name"
+msgstr "Nombre de la colección"
+
+msgid "For example, My Skyrim"
+msgstr "Por ejemplo, Mi Skyrim"
+
+msgid "Video game"
+msgstr "Videojuego"
+
+msgid "Choose a game"
+msgstr "Selecciona un juego"
+
+msgid "Create collection"
+msgstr "Crear colección"
+
+msgid "My collections"
+msgstr "Mis colecciones"
+
+msgid "Browse mods"
+msgstr "Explorar mods"
+
+msgid "You have no collections yet. Start with a game or add a mod from the catalogue."
+msgstr "Todavía no has creado colecciones. Empieza con un juego o añade un mod desde el catálogo."
+
+msgid "READ LATER"
+msgstr "PARA LEER DESPUÉS"
+
+msgid "Saved stories"
+msgstr "Historias guardadas"
+
+msgid "0 stories"
+msgstr "0 historias"
+
+msgid "Browse stories"
+msgstr "Explorar historias"
+
+msgid "You have not saved any stories yet. Save one from the home page, the archive or a story itself."
+msgstr "Aún no has guardado historias. Puedes hacerlo desde la portada, el archivo o una historia."
+
+msgid "QUICK ACCESS"
+msgstr "ACCESO RÁPIDO"
+
+msgid "Favourites"
+msgstr "Favoritos"
+
+msgid "You have not marked any mods as favourites yet."
+msgstr "Aún no has marcado mods como favoritos."
+
+msgid "Add to collection"
+msgstr "Añadir a colección"
+
+msgid "Favourite"
+msgstr "Favorito"
+
+msgid "Save to favourites"
+msgstr "Guardar en favoritos"
+
+msgid "Back to the catalogue"
+msgstr "Volver al catálogo"
+
+msgid "VIDEO GAME"
+msgstr "VIDEOJUEGO"
+
+msgid "VERSION"
+msgstr "VERSIÓN"
+
+msgid "PLATFORM"
+msgstr "PLATAFORMA"
+
+msgid "TYPE"
+msgstr "TIPO"
+
+msgid "CREATOR"
+msgstr "EQUIPO CREADOR"
+
+msgid "ORIGINAL SOURCE"
+msgstr "FUENTE ORIGINAL"
+
+msgid "About this mod"
+msgstr "De qué trata"
+
+msgid "Featured image"
+msgstr "Imagen destacada"
+
+msgid "Getting started"
+msgstr "Cómo empezar"
+
+msgid "Check the installation guide at the original source."
+msgstr "Consulta la guía de instalación de la fuente original."
+
+msgid "Reference links"
+msgstr "Enlaces de referencia"
+
+msgid "Visit the original source"
+msgstr "Visitar la fuente original"
+
+msgid "ModNoticias does not host or distribute files. Downloads are provided by the linked sources."
+msgstr "ModNoticias no aloja ni distribuye archivos. Las descargas se realizan desde las fuentes enlazadas."
+
+msgid "Back to sign in"
+msgstr "Volver a entrar"
+
+msgid "WELCOME BACK"
+msgstr "BIENVENIDO DE VUELTA"
+
+msgid "Sign in to your"
+msgstr "Entra a tu"
+
+msgid "library."
+msgstr "biblioteca."
+
+msgid "Sign in to browse your favourite mods, collections and saved stories."
+msgstr "Inicia sesión para consultar tus mods favoritos, colecciones e historias guardadas."
+
+msgid "Sign in"
+msgstr "Entrar"
+
+msgid "Forgot your password?"
+msgstr "¿Has olvidado la contraseña?"
+
+msgid "Don't have an account yet?"
+msgstr "¿Aún no tienes cuenta?"
+
+msgid "Create one for free"
+msgstr "Créala gratis"
+
+msgid "FREE ACCOUNT"
+msgstr "CUENTA GRATUITA"
+
+msgid "Your library,"
+msgstr "Tu biblioteca,"
+
+msgid "with you."
+msgstr "contigo."
+
+msgid "Save mods and stories to an account and access your library across devices."
+msgstr "Guarda mods y lecturas en una cuenta para ver tu biblioteca desde tus distintos dispositivos."
+
+msgid "Create account"
+msgstr "Crear cuenta"
+
+msgid "Already have an account?"
+msgstr "¿Ya tienes una cuenta?"
+
+msgid "Sign in here"
+msgstr "Entra aquí"
+
+msgid "Mods, for discovering without the hassle."
+msgstr "Mods, para descubrir sin líos."
+
+msgid "Mod radar"
+msgstr "Radar de mods"
+
+msgid "Mods to discover, without the fuss."
+msgstr "Mods, para descubrir sin líos."
+
+msgid "Reset your"
+msgstr "Restablece tu"
+
+msgid "password."
+msgstr "contraseña."
+
+msgid "ACCOUNT HELP"
+msgstr "AYUDA CON LA CUENTA"
+
+msgid "ACCOUNT DETAILS"
+msgstr "DATOS DE LA CUENTA"
+
+msgid "Recovery email"
+msgstr "Correo de recuperación"
+
+msgid "Use an email address you can access to reset your password."
+msgstr "Indica un correo al que puedas acceder para recuperar tu contraseña."
+
+msgid "Save email"
+msgstr "Guardar correo"
+
+msgid "Email saved."
+msgstr "Correo guardado."
+
+msgid "Enter the email address linked to your account. In this local demo, Django prints the reset link in the server console."
+msgstr "Introduce el correo asociado a tu cuenta. En esta demo local, Django muestra el enlace de recuperación en la consola del servidor."
+
+msgid "Send reset link"
+msgstr "Enviar enlace de recuperación"
+
+msgid "CHECK YOUR EMAIL"
+msgstr "REVISA TU CORREO"
+
+msgid "Reset link"
+msgstr "Enlace de recuperación"
+
+msgid "prepared."
+msgstr "preparado."
+
+msgid "If an account uses that email address, Django has generated a reset link. In this local demo, find it in the server console."
+msgstr "Si hay una cuenta con ese correo, Django ha generado un enlace de recuperación. En esta demo local, lo encontrarás en la consola del servidor."
+
+msgid "Choose a new"
+msgstr "Elige una nueva"
+
+msgid "Update password"
+msgstr "Actualizar contraseña"
+
+msgid "This link"
+msgstr "Este enlace"
+
+msgid "has expired."
+msgstr "ha caducado."
+
+msgid "Request a new password reset link to continue."
+msgstr "Solicita un nuevo enlace para restablecer la contraseña."
+
+msgid "Request a new link"
+msgstr "Solicitar un nuevo enlace"
+
+msgid "PASSWORD UPDATED"
+msgstr "CONTRASEÑA ACTUALIZADA"
+
+msgid "All set."
+msgstr "Todo listo."
+
+msgid "Welcome back."
+msgstr "Te damos la bienvenida."
+
+msgid "Your password has been changed. Sign in to open your library."
+msgstr "Tu contraseña ha cambiado. Entra para abrir tu biblioteca."
+
+msgid "Reset your ModNoticias password"
+msgstr "Restablece tu contraseña de ModNoticias"
+
+msgid "A password reset was requested for your ModNoticias account."
+msgstr "Se ha solicitado restablecer la contraseña de tu cuenta de ModNoticias."
+
+msgid "Open this link to choose a new password:"
+msgstr "Abre este enlace para elegir una nueva contraseña:"
+
+msgid "If you did not request a password reset, you can ignore this email."
+msgstr "Si no has solicitado restablecer la contraseña, puedes ignorar este mensaje."
+
+msgid "Username"
+msgstr "Nombre de usuario"
+
+msgid "Email address"
+msgstr "Correo electrónico"
+
+msgid "Up to 150 characters. Letters, digits and @/./+/-/_"
+msgstr "Hasta 150 caracteres. Letras, números y @/./+/-/_"
+
+msgid "Password"
+msgstr "Contraseña"
+
+msgid "Confirm password"
+msgstr "Repite la contraseña"
+
+msgid "Choose a password that is hard to guess."
+msgstr "Elige una contraseña difícil de adivinar."
+
+msgid "An account already uses this email address."
+msgstr "Ya hay una cuenta con esa dirección de correo."
+
+msgid "COMUNIDAD / APOYO"
+msgstr "COMUNIDAD / APOYO"
+
+msgid "¿Te gusta ModNoticias?"
+msgstr "¿Te gusta ModNoticias?"
+
+msgid "Ayúdanos a seguir."
+msgstr "Ayúdanos a seguir."
+
+msgid "Tu apoyo nos ayuda a crear nuevas historias y mantener el proyecto independiente."
+msgstr "Tu apoyo nos ayuda a crear nuevas historias y mantener el proyecto independiente."
+
+msgid "APOYA EL PROYECTO"
+msgstr "APOYA EL PROYECTO"
+
+msgid "SÍGUENOS"
+msgstr "SÍGUENOS"
+
+msgid "Próximamente"
+msgstr "Próximamente"
+
+msgid "Mod name"
+msgstr "Nombre del mod"
+
+msgid "Game"
+msgstr "Videojuego"
+
+msgid "Link to the mod"
+msgstr "Enlace al mod"
+
+msgid "Why do you recommend it? (optional)"
+msgstr "¿Por qué lo recomiendas? (opcional)"
+
+msgid "Email for questions (optional)"
+msgstr "Correo para consultas (opcional)"
+
+msgid "MOD RADAR"
+msgstr "RADAR DE MODS"
+
+msgid "COMMUNITY PICKS"
+msgstr "PROPUESTAS DE LA COMUNIDAD"
+
+msgid "Share a mod"
+msgstr "Propón un mod"
+
+msgid "with the community."
+msgstr "para la comunidad."
+
+msgid "No account is needed. Send us a mod to consider; every suggestion is reviewed before it can appear on the site."
+msgstr "No necesitas cuenta. Envíanos un mod para que lo valoremos; revisamos todas las propuestas antes de publicarlas."
+
+msgid "Thanks! Your suggestion has been sent to the editors for review."
+msgstr "¡Gracias! Hemos enviado tu propuesta al equipo editorial para revisarla."
+
+msgid "Leave this field empty"
+msgstr "Deja este campo vacío"
+
+msgid "Optional. We will only use it if we need to ask you something."
+msgstr "Opcional. Solo lo usaremos si necesitamos preguntarte algo."
+
+msgid "Send suggestion"
+msgstr "Enviar propuesta"
+
+msgid "Back to mods"
+msgstr "Volver a los mods"
+
+msgid "Know a mod worth sharing?"
+msgstr "¿Conoces un mod que merezca la pena compartir?"
+
+msgid "Suggest a mod"
+msgstr "Proponer un mod"
+
+msgid "Preview"
+msgstr "Vista previa"
+
+msgid "Private preview — this content is not published."
+msgstr "Vista previa privada — este contenido no está publicado."
+
+msgid "Mod"
+msgstr "Mod"
+
+msgid "Article"
+msgstr "Artículo"
+
+msgid "Broken link"
+msgstr "Enlace roto"
+
+msgid "Outdated information"
+msgstr "Información desactualizada"
+
+msgid "Image or credit issue"
+msgstr "Problema con la imagen o su crédito"
+
+msgid "Correction or missing information"
+msgstr "Corrección o información que falta"
+
+msgid "Other"
+msgstr "Otro"
+
+msgid "What is wrong?"
+msgstr "¿Qué problema has encontrado?"
+
+msgid "What should we correct?"
+msgstr "¿Qué deberíamos corregir?"
+
+msgid "Email for follow-up (optional)"
+msgstr "Correo electrónico de contacto (opcional)"
+
+msgid "Report a problem with this page"
+msgstr "Avisar de un problema con esta ficha"
+
+msgid "Tell the editors if a link is broken, information is out of date, or something else needs correcting."
+msgstr "Avísanos si hay un enlace roto, información desactualizada o algo que debamos corregir."
+
+msgid "Thanks, your report has been sent to the editors for review."
+msgstr "Gracias, hemos enviado el aviso al equipo editorial para que lo revise."
+
+msgid "Send report"
+msgstr "Enviar aviso"
+
+msgid "Privacy and browser storage"
+msgstr "Privacidad y almacenamiento del navegador"
+
+msgid "Privacy and storage"
+msgstr "Privacidad y almacenamiento"
+
+msgid "Back to home"
+msgstr "Volver al inicio"
+
+msgid "INFORMATION / DATA"
+msgstr "INFORMACIÓN / DATOS"
+
+msgid "This page describes what ModNoticias stores in the current demo and why."
+msgstr "Esta página describe qué guarda ModNoticias en la demo actual y con qué finalidad."
+
+msgid "Before a public launch, identify the data controller and provide a contact address for privacy requests."
+msgstr "Antes de publicar la web, identifica al responsable del tratamiento y facilita un contacto para las solicitudes de privacidad."
+
+msgid "Information in your account"
+msgstr "Información de tu cuenta"
+
+msgid "If you register, the site stores your username, email address and a password hash. Django does not store your original password."
+msgstr "Si te registras, la web guarda tu nombre de usuario, correo electrónico y una clave derivada de tu contraseña. Django no guarda la contraseña original."
+
+msgid "When you save a library while signed in, your collections, favourite mods and saved stories are synced with your account."
+msgstr "Si guardas tu biblioteca con la sesión iniciada, tus colecciones, mods favoritos e historias guardadas se sincronizan con tu cuenta."
+
+msgid "Suggestions and reports"
+msgstr "Propuestas y avisos"
+
+msgid "When you suggest a mod or report a page, your message is stored for editorial review. The contact email is optional."
+msgstr "Cuando propones un mod o avisas de un problema en una página, el mensaje se guarda para que lo revise el equipo editorial. El correo de contacto es opcional."
+
+msgid "Cookies"
+msgstr "Cookies"
+
+msgid "Session and CSRF cookies support sign-in and protect forms. The language preference cookie is saved only after you choose a language and is used only to remember that choice; it expires after one year."
+msgstr "Las cookies de sesión y CSRF permiten iniciar sesión y protegen los formularios. La cookie de idioma solo se guarda cuando eliges un idioma y se usa para recordar esa elección; caduca al cabo de un año."
+
+msgid "This version does not include analytics or advertising cookies."
+msgstr "Esta versión no utiliza cookies de analítica ni de publicidad."
+
+msgid "Browser storage"
+msgstr "Almacenamiento del navegador"
+
+msgid "The browser stores your theme choice and a local copy of library data. While signed out, your library stays in that browser; when signed in, it is also synced to your account."
+msgstr "El navegador guarda la elección del tema y una copia local de la biblioteca. Si no has iniciado sesión, tu biblioteca se queda en ese navegador; al iniciar sesión, también se sincroniza con tu cuenta."
+
+msgid "The service worker caches public static files for faster or offline loading. It does not cache private account or admin pages."
+msgstr "El service worker guarda archivos estáticos públicos para acelerar la carga o permitirla sin conexión. No almacena páginas privadas de cuentas ni del admin."
+
+msgid "External requests"
+msgstr "Conexiones externas"
+
+msgid "The interface currently requests its fonts from Google Fonts. Loading the page connects your browser to Google, which may process network information such as your IP address."
+msgstr "La interfaz solicita actualmente sus tipografías a Google Fonts. Al cargar la página, el navegador se conecta con Google, que puede procesar datos de red como tu dirección IP."
+
+msgid "No analytics or advertising scripts are installed in the current project."
+msgstr "El proyecto actual no incluye scripts de analítica ni de publicidad."
+
+msgid "Storage duration and contact"
+msgstr "Conservación y contacto"
+
+msgid "Account, suggestion and report records remain in the project database until they are deleted by the editorial team. The current demo has no automatic deletion period."
+msgstr "Los datos de cuentas, propuestas y avisos permanecen en la base de datos hasta que el equipo editorial los elimina. Esta demo no tiene un plazo automático de borrado."
+
+msgid "For requests about your personal data, contact"
+msgstr "Para solicitar información o cambios sobre tus datos personales, escribe a"
+
+msgid "The privacy contact is not configured yet. Set MODNOTICIAS_PRIVACY_CONTACT before a public launch."
+msgstr "El contacto de privacidad aún no está configurado. Define MODNOTICIAS_PRIVACY_CONTACT antes de publicar la web."
+
+msgid "To remove the theme choice or guest library, clear this site's stored data in your browser."
+msgstr "Para eliminar el tema o la biblioteca de invitado, borra los datos guardados por este sitio desde tu navegador."
+
+msgid "PORTABLE LIBRARY"
+msgstr "BIBLIOTECA PORTÁTIL"
+
+msgid "Back up or move your library"
+msgstr "Haz una copia o mueve tu biblioteca"
+
+msgid "Export your collections, favourites and saved stories to a JSON file, or merge a previous backup into this library."
+msgstr "Exporta tus colecciones, favoritos e historias guardadas a un archivo JSON, o combina una copia anterior con esta biblioteca."
+
+msgid "Download backup"
+msgstr "Descargar copia"
+
+msgid "Import and merge"
+msgstr "Importar y combinar"
+
+msgid "Filter by game"
+msgstr "Filtrar por videojuego"
+
+msgid "All games"
+msgstr "Todos los videojuegos"
+
+msgid "Library backups are downloaded to your device and are never uploaded by the export action. The JSON file contains your collection names and saved item IDs; keep it private."
+msgstr "Las copias de la biblioteca se descargan en tu dispositivo; la exportación no las sube a ModNoticias. El JSON contiene los nombres de tus colecciones y los identificadores de los elementos guardados. Consérvalo en privado."
+
+msgid "More mods like this"
+msgstr "Más mods como este"
+
+msgid "Print or save as PDF"
+msgstr "Imprimir o guardar como PDF"

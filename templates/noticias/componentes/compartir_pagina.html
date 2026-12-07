@@ -1,0 +1,20 @@
+{% load i18n %}
+<div class="page-share" hidden>
+  <button
+    class="page-share-button"
+    type="button"
+    data-share-page
+    data-success="{% translate 'Link copied' %}"
+    data-error="{% translate 'Could not share this link.' %}"
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="18" cy="5" r="3"></circle>
+      <circle cx="6" cy="12" r="3"></circle>
+      <circle cx="18" cy="19" r="3"></circle>
+      <path d="m8.7 10.6 6.6-4.2m-6.6 7 6.6 4.1"></path>
+    </svg>
+    <span>{% translate "Share this page" %}</span>
+    <span aria-hidden="true">↗</span>
+  </button>
+  <p class="page-share-feedback" data-share-feedback role="status" aria-live="polite"></p>
+</div>

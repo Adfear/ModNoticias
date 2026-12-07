@@ -1,0 +1,12 @@
+{% load i18n %}
+<a class="related-mod-card{% if mod.url_imagen %} has-image{% endif %}" href="{{ mod.get_absolute_url }}">
+  {% if mod.url_imagen %}
+  <img src="{{ mod.url_imagen }}" alt="" loading="lazy" decoding="async" width="300" height="180" />
+  {% endif %}
+  <span class="related-mod-copy">
+    <span class="related-mod-game">{{ mod.display_game }}</span>
+    <strong>{{ mod.display_title }}</strong>
+    <span class="related-mod-summary">{{ mod.display_summary }}</span>
+    <span class="related-mod-action">{% translate "Open the mod page" %} ↗</span>
+  </span>
+</a>

@@ -1,0 +1,121 @@
+{% load static i18n %}{# Cabecera con selector propio de idioma #}
+{% translate "Portada" as nav_home %}
+{% translate "Historias" as nav_stories %}
+{% translate "Mods" as nav_mods %}
+{% translate "Mi espacio" as nav_my_space %}
+{% translate "Mi colección" as nav_my_collection %}
+{% translate "Entrar" as nav_login %}
+{% translate "Creadores" as nav_creators %}
+<div class="announcement">
+  <span class="live-dot"></span> {% translate "Edición 001" %}
+  <span class="announcement-divider">/</span> {% translate "La cultura del mod, en primer plano" %}
+</div>
+<header class="masthead">
+  <button
+    class="menu-toggle"
+    type="button"
+    aria-label="{% translate 'Abrir menú' %}"
+    aria-expanded="false"
+    aria-controls="section-nav"
+    data-open-label="{% translate 'Abrir menú' %}"
+    data-close-label="{% translate 'Cerrar menú' %}"
+  >
+    <span></span><span></span>
+  </button>
+  <a
+    class="wordmark"
+    href="{% url 'noticias:inicio' %}"
+    aria-label="{% translate 'ModNoticias, inicio' %}"
+    ><img
+      class="wordmark-art"
+      src="{% static 'assets/logo-modnoticias.svg' %}"
+      alt=""
+  /></a>
+  <p class="masthead-tagline">{% translate "Mods, para descubrir sin líos." %}</p>
+  <div class="masthead-actions d-flex align-items-center">
+    <button
+      class="icon-button search-toggle"
+      type="button"
+      aria-label="{% translate 'Abrir búsqueda' %}"
+      title="{% translate 'Buscar' %}"
+      aria-expanded="false"
+      aria-controls="search-panel"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="10.8" cy="10.8" r="6.8"></circle>
+        <path d="m16 16 5 5"></path>
+      </svg>
+    </button>
+    <button class="theme-toggle" type="button" aria-label="{% translate 'Modo noche' %}" title="{% translate 'Modo noche' %}" data-night-label="{% translate 'Modo noche' %}" data-day-label="{% translate 'Modo claro' %}">
+      <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="3.5"></circle>
+        <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+      </svg>
+      <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z"></path>
+      </svg>
+    </button>
+    <details class="language-switch">
+      <summary aria-label="{% translate 'Cambiar idioma' %}" title="{% translate 'Cambiar idioma' %}">
+        {% if LANGUAGE_CODE == 'en' %}
+        <svg class="language-flag flag-en" viewBox="0 0 60 30" aria-hidden="true">
+          <rect width="60" height="30" fill="#012169" />
+          <path d="m0 0 60 30M60 0 0 30" stroke="#fff" stroke-width="6" />
+          <path d="m0 0 60 30M60 0 0 30" stroke="#c8102e" stroke-width="2.5" />
+          <path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10" />
+          <path d="M30 0v30M0 15h60" stroke="#c8102e" stroke-width="5" />
+        </svg>
+        {% elif LANGUAGE_CODE == 'gl' %}
+        <svg class="language-flag flag-gl" viewBox="0 0 60 30" aria-hidden="true">
+          <rect width="60" height="30" fill="#fff" />
+          <path d="M-4 26 49-4h15L11 34H-4Z" fill="#2e6db4" />
+        </svg>
+        {% else %}
+        <svg class="language-flag flag-es" viewBox="0 0 60 30" aria-hidden="true">
+          <rect width="60" height="30" fill="#aa151b" />
+          <rect y="7.5" width="60" height="15" fill="#f1bf00" />
+        </svg>
+        {% endif %}
+      </summary>
+      <div class="language-options">
+        <form action="{% url 'noticias:cambiar_idioma' %}" method="post">
+          {% csrf_token %}<input type="hidden" name="next" value="{{ request.get_full_path }}" />
+          <button type="submit" name="language" value="es" {% if LANGUAGE_CODE == 'es' %}aria-current="true"{% endif %}>
+            <span class="language-choice"><svg class="language-flag flag-es" viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#aa151b" /><rect y="7.5" width="60" height="15" fill="#f1bf00" /></svg>Español</span>
+            {% if LANGUAGE_CODE == 'es' %}<span aria-hidden="true">✓</span>{% endif %}
+          </button>
+        </form>
+        <form action="{% url 'noticias:cambiar_idioma' %}" method="post">
+          {% csrf_token %}<input type="hidden" name="next" value="{{ request.get_full_path }}" />
+          <button type="submit" name="language" value="en" {% if LANGUAGE_CODE == 'en' %}aria-current="true"{% endif %}>
+            <span class="language-choice"><svg class="language-flag flag-en" viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#012169" /><path d="m0 0 60 30M60 0 0 30" stroke="#fff" stroke-width="6" /><path d="m0 0 60 30M60 0 0 30" stroke="#c8102e" stroke-width="2.5" /><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10" /><path d="M30 0v30M0 15h60" stroke="#c8102e" stroke-width="5" /></svg>English</span>
+            {% if LANGUAGE_CODE == 'en' %}<span aria-hidden="true">✓</span>{% endif %}
+          </button>
+        </form>
+        <form action="{% url 'noticias:cambiar_idioma' %}" method="post">
+          {% csrf_token %}<input type="hidden" name="next" value="{{ request.get_full_path }}" />
+          <button type="submit" name="language" value="gl" {% if LANGUAGE_CODE == 'gl' %}aria-current="true"{% endif %}>
+            <span class="language-choice"><svg class="language-flag flag-gl" viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#fff" /><path d="M-4 26 49-4h15L11 34H-4Z" fill="#2e6db4" /></svg>Galego</span>
+            {% if LANGUAGE_CODE == 'gl' %}<span aria-hidden="true">✓</span>{% endif %}
+          </button>
+        </form>
+      </div>
+    </details>
+    <a class="subscribe-link" href="{% if request.user.is_authenticated %}{% url 'noticias:mi_espacio' %}{% else %}{% url 'noticias:acceso' %}{% endif %}">
+      {% if request.user.is_authenticated %}{% translate "Mi espacio" %}{% else %}{% translate "Entrar" %}{% endif %} <span>↗</span>
+    </a>
+  </div>
+</header>
+<nav id="section-nav" class="section-nav" aria-label="{% translate 'Secciones' %}">
+  {% include "noticias/componentes/enlace_menu.html" with ruta="noticias:inicio" clave="inicio" texto=nav_home %}
+  {% include "noticias/componentes/enlace_menu.html" with ruta="noticias:historias" clave="historias" texto=nav_stories %}
+  {% include "noticias/componentes/enlace_menu.html" with ruta="noticias:mods" clave="mods" texto=nav_mods %}
+  {% if request.user.is_authenticated %}
+  {% include "noticias/componentes/enlace_menu.html" with ruta="noticias:mi_espacio" clave="colecciones" texto=nav_my_space %}
+  {% else %}
+  {% include "noticias/componentes/enlace_menu.html" with ruta="noticias:colecciones" clave="colecciones" texto=nav_my_collection %}
+  {% endif %}
+  {% if not request.user.is_authenticated %}{% include "noticias/componentes/enlace_menu.html" with ruta="noticias:acceso" clave="cuenta" texto=nav_login %}{% endif %}
+  {% include "noticias/componentes/enlace_menu.html" with ruta="noticias:creadores" clave="creadores" texto=nav_creators %}
+  <span class="nav-date">{% translate "MODS · CULTURA · COMUNIDAD" %}</span>
+</nav>

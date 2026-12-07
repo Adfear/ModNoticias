@@ -1,0 +1,20 @@
+{% extends "noticias/base.html" %}{% load i18n %}
+{% block content %}
+<main class="account-page" id="contenido">
+  <section class="account-card">
+    <div class="issue-label"><span>{% translate "MY SPACE" %}</span><span>{% translate "ACCOUNT HELP" %}</span></div>
+    {% if validlink %}
+    <h1>{% translate "Choose a new" %}<br /><em>{% translate "password." %}</em></h1>
+    <form class="account-form" method="post">
+      {% csrf_token %}
+      {% for field in form %}<div class="account-field">{{ field.label_tag }}{{ field }}{% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}{% if field.errors %}<div class="account-errors">{{ field.errors }}</div>{% endif %}</div>{% endfor %}
+      <button class="btn" type="submit">{% translate "Update password" %} <span>→</span></button>
+    </form>
+    {% else %}
+    <h1>{% translate "This link" %}<br /><em>{% translate "has expired." %}</em></h1>
+    <p>{% translate "Request a new password reset link to continue." %}</p>
+    <a class="text-link" href="{% url 'noticias:recuperar_contrasena' %}">{% translate "Request a new link" %} →</a>
+    {% endif %}
+  </section>
+</main>
+{% endblock %}

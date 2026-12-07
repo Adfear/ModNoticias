@@ -1,0 +1,25 @@
+<div class="col">
+  <article class="card h-100 story-card mod-card">
+    <a class="card-art" href="{{ mod.get_absolute_url }}"
+      >{% include "noticias/componentes/portada_imagen.html" with elemento=mod %}</a
+    >
+    <div class="card-meta">
+      <span>{{ mod.display_game }}</span><span>{{ mod.display_genre }}</span>
+    </div>
+    <h3><a class="card-primary-link" href="{{ mod.get_absolute_url }}">{{ mod.display_title }}</a></h3>
+    <p>{{ mod.display_summary }}</p>
+    <dl>
+      <div>
+        <dt>{% if LANGUAGE_CODE == 'en' %}PLATFORM{% else %}PLATAFORMA{% endif %}</dt>
+        <dd>{{ mod.display_platform }}</dd>
+      </div>
+      <div>
+        <dt>{% if LANGUAGE_CODE == 'en' %}SOURCE{% else %}FUENTE{% endif %}</dt>
+        <dd>{{ mod.dominio_fuente }}</dd>
+      </div>
+    </dl>
+    <div class="mod-card-actions">
+      <a class="text-link" href="{{ mod.get_absolute_url }}">{% if LANGUAGE_CODE == 'en' %}View details{% else %}Ver ficha{% endif %} →</a>{% include "noticias/componentes/acciones_mod.html" %}
+    </div>
+  </article>
+</div>

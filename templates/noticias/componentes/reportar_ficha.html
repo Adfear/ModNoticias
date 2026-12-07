@@ -1,0 +1,29 @@
+{% load i18n %}
+<details class="content-report" id="reportar-ficha"{% if report_open or report_sent %} open{% endif %}>
+  <summary class="content-report-trigger">{% translate "Report a problem with this page" %}</summary>
+  <div class="content-report-panel">
+    <p>{% translate "Tell the editors if a link is broken, information is out of date, or something else needs correcting." %}</p>
+    {% if report_sent %}
+    <p class="content-report-success" role="status">{% translate "Thanks, your report has been sent to the editors for review." %}</p>
+    {% else %}
+    <form class="content-report-form" method="post" action="{{ report_action }}">
+      {% csrf_token %}
+      {% if report_form.non_field_errors %}<div class="account-errors">{{ report_form.non_field_errors }}</div>{% endif %}
+      <div class="suggestion-honeypot" aria-hidden="true">
+        <label for="id_fax_number">{% translate "Leave this field empty" %}</label>
+        {{ report_form.fax_number }}
+      </div>
+      {% for field in report_form %}
+        {% if field.name != "fax_number" %}
+        <div class="account-field">
+          {{ field.label_tag }}{{ field }}
+          {% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}
+          {% if field.errors %}<div class="account-errors">{{ field.errors }}</div>{% endif %}
+        </div>
+        {% endif %}
+      {% endfor %}
+      <button class="btn content-report-submit" type="submit">{% translate "Send report" %} <span>→</span></button>
+    </form>
+    {% endif %}
+  </div>
+</details>

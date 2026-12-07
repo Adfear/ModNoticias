@@ -1,0 +1,17 @@
+{% extends "noticias/base.html" %}{% load i18n %}
+{% block content %}
+<main class="account-page" id="contenido">
+  <section class="account-card">
+    <div class="issue-label"><span>{% translate "MY SPACE" %}</span><span>{% translate "ACCOUNT HELP" %}</span></div>
+    <h1>{% translate "Reset your" %}<br /><em>{% translate "password." %}</em></h1>
+    <p>{% translate "Enter the email address linked to your account. In this local demo, Django prints the reset link in the server console." %}</p>
+    <form class="account-form" method="post">
+      {% csrf_token %}
+      {% if form.non_field_errors %}<div class="account-errors">{{ form.non_field_errors }}</div>{% endif %}
+      <div class="account-field">{{ form.email.label_tag }}{{ form.email }}{% if form.email.errors %}<div class="account-errors">{{ form.email.errors }}</div>{% endif %}</div>
+      <button class="btn" type="submit">{% translate "Send reset link" %} <span>→</span></button>
+    </form>
+    <p class="account-switch"><a href="{% url 'noticias:acceso' %}">← {% translate "Back to sign in" %}</a></p>
+  </section>
+</main>
+{% endblock %}

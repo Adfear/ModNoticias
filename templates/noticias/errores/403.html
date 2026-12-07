@@ -1,0 +1,4 @@
+{% extends "noticias/errores/base_error.html" %}
+{% load i18n %}
+{% block error_title %}{% translate "Access restricted" %}{% endblock %}
+{% block error_message %}{% translate "You do not have permission to open this page." %}{% endblock %}

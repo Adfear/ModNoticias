@@ -1,0 +1,24 @@
+{% extends "noticias/base.html" %}{% load i18n %}
+{% block content %}
+<main class="account-page" id="contenido">
+  <section class="account-card">
+    <div class="issue-label"><span>{% translate "MY SPACE" %}</span><span>{% translate "WELCOME BACK" %}</span></div>
+    <h1>{% translate "Sign in to your" %}<br /><em>{% translate "library." %}</em></h1>
+    <p>{% translate "Sign in to browse your favourite mods, collections and saved stories." %}</p>
+    <form class="account-form" method="post">
+      {% csrf_token %}
+      <input type="hidden" name="next" value="{{ next }}" />
+      {% if form.non_field_errors %}<div class="account-errors">{{ form.non_field_errors }}</div>{% endif %}
+      {% for field in form %}
+      <div class="account-field">
+        {{ field.label_tag }}{{ field }}
+        {% if field.errors %}<div class="account-errors">{{ field.errors }}</div>{% endif %}
+      </div>
+      {% endfor %}
+      <button class="btn" type="submit">{% translate "Sign in" %} <span>→</span></button>
+    </form>
+    <p class="account-switch"><a href="{% url 'noticias:recuperar_contrasena' %}">{% translate "Forgot your password?" %}</a></p>
+    <p class="account-switch">{% translate "Don't have an account yet?" %} <a href="{% url 'noticias:registro' %}">{% translate "Create one for free" %} →</a></p>
+  </section>
+</main>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends "admin/change_form.html" %}
+{% load i18n %}
+{% block object-tools-items %}
+  {{ block.super }}
+  {% if original and can_preview %}
+    {% for language, label in preview_languages %}
+      <li><a href="{% url preview_url_name original.pk %}?language={{ language }}" target="_blank" rel="noopener noreferrer">{% translate "Preview" %} {{ label }}</a></li>
+    {% endfor %}
+  {% endif %}
+{% endblock %}

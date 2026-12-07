@@ -1,0 +1,52 @@
+{% extends "noticias/base.html" %} {% load i18n %}{% block content %}
+<main class="article-layout privacy-layout" id="contenido">
+  <a class="article-back" href="{% url 'noticias:inicio' %}">← {% translate "Back to home" %}</a>
+  <article class="article-detail privacy-detail">
+    <div class="article-category">{% translate "INFORMATION / DATA" %}</div>
+    <h1>{% translate "Privacy and browser storage" %}</h1>
+    <p class="article-deck">{% translate "This page describes what ModNoticias stores in the current demo and why." %}</p>
+    <p class="privacy-draft-note">{% translate "Before a public launch, identify the data controller and provide a contact address for privacy requests." %}</p>
+
+    <section class="privacy-section">
+      <h2>{% translate "Information in your account" %}</h2>
+      <p>{% translate "If you register, the site stores your username, email address and a password hash. Django does not store your original password." %}</p>
+      <p>{% translate "When you save a library while signed in, your collections, favourite mods and saved stories are synced with your account." %}</p>
+    </section>
+
+    <section class="privacy-section">
+      <h2>{% translate "Suggestions and reports" %}</h2>
+      <p>{% translate "When you suggest a mod or report a page, your message is stored for editorial review. The contact email is optional." %}</p>
+    </section>
+
+    <section class="privacy-section">
+      <h2>{% translate "Cookies" %}</h2>
+      <p>{% translate "Session and CSRF cookies support sign-in and protect forms. The language preference cookie is saved only after you choose a language and is used only to remember that choice; it expires after one year." %}</p>
+      <p>{% translate "This version does not include analytics or advertising cookies." %}</p>
+    </section>
+
+    <section class="privacy-section">
+      <h2>{% translate "Browser storage" %}</h2>
+      <p>{% translate "The browser stores your theme choice and a local copy of library data. While signed out, your library stays in that browser; when signed in, it is also synced to your account." %}</p>
+      <p>{% translate "Library backups are downloaded to your device and are never uploaded by the export action. The JSON file contains your collection names and saved item IDs; keep it private." %}</p>
+      <p>{% translate "The service worker caches public static files for faster or offline loading. It does not cache private account or admin pages." %}</p>
+    </section>
+
+    <section class="privacy-section">
+      <h2>{% translate "External requests" %}</h2>
+      <p>{% translate "The interface currently requests its fonts from Google Fonts. Loading the page connects your browser to Google, which may process network information such as your IP address." %}</p>
+      <p>{% translate "No analytics or advertising scripts are installed in the current project." %}</p>
+    </section>
+
+    <section class="privacy-section">
+      <h2>{% translate "Storage duration and contact" %}</h2>
+      <p>{% translate "Account, suggestion and report records remain in the project database until they are deleted by the editorial team. The current demo has no automatic deletion period." %}</p>
+      {% if privacy_contact %}
+      <p>{% translate "For requests about your personal data, contact" %}: <a href="mailto:{{ privacy_contact }}">{{ privacy_contact }}</a></p>
+      {% else %}
+      <p class="privacy-contact-pending">{% translate "The privacy contact is not configured yet. Set MODNOTICIAS_PRIVACY_CONTACT before a public launch." %}</p>
+      {% endif %}
+      <p>{% translate "To remove the theme choice or guest library, clear this site's stored data in your browser." %}</p>
+    </section>
+  </article>
+</main>
+{% endblock %}
