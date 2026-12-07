@@ -9,3 +9,4 @@ staticfiles/
 tmp/
 output/
 *.zip
+scripts/documentos_memoria/
