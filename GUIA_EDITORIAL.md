@@ -195,9 +195,10 @@ python manage.py importar_contenido
 El importador no duplica fichas existentes y completa únicamente los campos de
 traducción vacíos. No lo uses como sustituto de la edición en el admin.
 
-## 11. Migrar SQLite a PostgreSQL en Alwaysdata
+## 11. Importar una base SQLite antigua a PostgreSQL en Alwaysdata
 
-El archivo `migrar_a_postgresql.py` ejecuta la migración de datos. El comando
+La aplicación utiliza PostgreSQL. Si necesitas importar una base SQLite antigua,
+el archivo `migrar_a_postgresql.py` ejecuta la transferencia. El comando
 `migrar_sqlite_a_postgresql` crea primero el esquema PostgreSQL, copia el
 contenido editorial, las propuestas, los grupos y las cuentas, y compara los
 recuentos al terminar. No elimina ni cambia `db.sqlite3`.
@@ -211,12 +212,12 @@ Antes de ejecutarlo:
    o grupos en el destino para evitar mezclar o duplicar datos.
 3. Sube el proyecto y la base `db.sqlite3` que quieras migrar. Ese archivo está
    excluido de Git y no se incluye automáticamente en los paquetes de código.
-4. Configura Python 3.14 en Alwaysdata, crea el entorno virtual e instala las
-   dependencias PostgreSQL:
+4. Configura Python en Alwaysdata, crea el entorno virtual e instala las
+   dependencias del proyecto:
 
    ```bash
    python -m venv .venv
-   .venv/bin/python -m pip install -r requirements-postgresql.txt
+   .venv/bin/python -m pip install -r requirements.txt
    ```
 
 5. Desde SSH en la carpeta del proyecto, ejecuta:
@@ -230,8 +231,8 @@ Antes de ejecutarlo:
    guarda en un archivo. También se puede indicar otra SQLite con `--sqlite
    /ruta/a/db.sqlite3`.
 
-El asistente requiere `MODNOTICIAS_BD=postgresql` por dentro y no modifica la
-configuración ni inicia servidores. La conexión a PostgreSQL debe usar el host
+El asistente se conecta a PostgreSQL y no modifica la configuración ni inicia
+servidores. La conexión debe usar el host
 del panel de Alwaysdata (formato habitual `postgresql-[cuenta].alwaysdata.net`)
 y el puerto que indique el panel, normalmente `5432`.
 

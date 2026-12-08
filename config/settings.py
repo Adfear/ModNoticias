@@ -64,7 +64,7 @@ TEMPLATES = [{
     },
 }]
 
-# SQLite es el motor local predeterminado; el selector también acepta PostgreSQL.
+# PostgreSQL es el único motor de ejecución del proyecto.
 DATABASES = {"default": configurar_base_datos(BASE_DIR)}
 
 AUTH_PASSWORD_VALIDATORS = [

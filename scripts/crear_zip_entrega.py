@@ -12,7 +12,6 @@ ROOT_FILES = (
     "README.md",
     "manage.py",
     "requirements.txt",
-    "requirements-postgresql.txt",
     "migrar_a_postgresql.py",
     "GUIA_USUARIO.md",
     "GUIA_EDITORIAL.md",

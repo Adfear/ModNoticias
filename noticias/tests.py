@@ -212,12 +212,14 @@ class PruebasConfiguracionBaseDatos(SimpleTestCase):
         with self.assertRaisesMessage(CommandError, "La base activa no es PostgreSQL"):
             call_command("migrar_sqlite_a_postgresql", stdout=StringIO())
 
-    def test_sqlite_es_el_motor_por_defecto(self):
-        configuracion = configurar_base_datos(Path("proyecto"), {})
-        self.assertEqual(configuracion["ENGINE"], "django.db.backends.sqlite3")
-        self.assertEqual(configuracion["NAME"], Path("proyecto/db.sqlite3"))
+    def test_postgresql_es_el_motor_por_defecto(self):
+        configuracion = configurar_base_datos(Path("proyecto"), {
+            "POSTGRES_DB": "modnoticias", "POSTGRES_USER": "modnoticias",
+        })
+        self.assertEqual(configuracion["ENGINE"], "django.db.backends.postgresql")
+        self.assertEqual(configuracion["NAME"], "modnoticias")
 
-    def test_postgresql_se_activa_expresamente(self):
+    def test_postgresql_acepta_configuracion_explicita(self):
         configuracion = configurar_base_datos(Path("proyecto"), {
             "MODNOTICIAS_BD": "postgresql", "POSTGRES_DB": "modnoticias",
             "POSTGRES_USER": "modnoticias", "POSTGRES_PASSWORD": "solo-prueba",
@@ -228,7 +230,7 @@ class PruebasConfiguracionBaseDatos(SimpleTestCase):
 
     def test_motor_incorrecto_devuelve_error(self):
         with self.assertRaises(ImproperlyConfigured):
-            configurar_base_datos(Path("proyecto"), {"MODNOTICIAS_BD": "otro"})
+            configurar_base_datos(Path("proyecto"), {"MODNOTICIAS_BD": "sqlite"})
 
     def test_postgresql_requiere_base_y_usuario(self):
         with self.assertRaises(ImproperlyConfigured):

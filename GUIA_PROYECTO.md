@@ -11,6 +11,16 @@ En Windows, abre PowerShell dentro de la carpeta del proyecto. La primera vez:
 ```powershell
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
+
+# Configura tu base PostgreSQL en esta misma ventana.
+$env:MODNOTICIAS_BD = "postgresql"
+$env:POSTGRES_DB = "modNoticias"
+$env:POSTGRES_USER = "postgres"
+$env:POSTGRES_HOST = "127.0.0.1"
+$env:POSTGRES_PORT = "5432"
+$env:POSTGRES_PASSWORD = Read-Host "Contraseña de PostgreSQL" -MaskInput
+
+.venv\Scripts\python.exe manage.py shell -c "from django.conf import settings; print(settings.DATABASES['default']['ENGINE'])"
 .venv\Scripts\python.exe manage.py migrate
 .venv\Scripts\python.exe manage.py importar_contenido
 .venv\Scripts\python.exe manage.py runserver 8002
@@ -27,9 +37,11 @@ Para crear el usuario del panel:
 .venv\Scripts\python.exe manage.py createsuperuser
 ```
 
-Después entra en `http://127.0.0.1:8002/admin/`. La configuración local usa
-SQLite en `db.sqlite3`. El proyecto solo cambia a PostgreSQL si se configura
-expresamente `MODNOTICIAS_BD=postgresql` y sus variables de conexión.
+Después entra en `http://127.0.0.1:8002/admin/`. PostgreSQL es el único motor de
+la aplicación. Las variables deben seguir configuradas en la misma terminal
+desde la que se ejecuta Django. La comprobación debe mostrar
+`django.db.backends.postgresql`. Importa el contenido de ejemplo solo en una
+base nueva; no lo hagas en la base que ya contiene la web.
 
 ## 2. Páginas de la web
 
@@ -174,7 +186,7 @@ Las imágenes pueden ser una ruta bajo `static/` o una URL HTTPS externa.
 | --- | --- |
 | `manage.py` | Comandos de Django y servidor local. |
 | `config/settings.py` | Aplicaciones, idioma, seguridad y contacto de privacidad por entorno. |
-| `config/base_datos.py` | Selección de SQLite o PostgreSQL. |
+| `config/base_datos.py` | Configuración obligatoria de PostgreSQL. |
 | `config/urls.py` | Admin, idioma, rutas principales y página 404. |
 | `noticias/models.py` | Artículos, mods, autores, juegos, propuestas, avisos y biblioteca. |
 | `noticias/http_views/public.py` | Portada, catálogos, fichas, propuestas y avisos. |
@@ -189,7 +201,7 @@ Las imágenes pueden ser una ruta bajo `static/` o una URL HTTPS externa.
 | `noticias/management/commands/` | Importación y diagnóstico editorial. |
 | `noticias/migrations/` | Cambios reproducibles del esquema de base de datos. |
 | `noticias/tests.py` | Pruebas de rutas, cuentas, admin, datos y configuración. |
-| `datos/contenido_inicial.json` | Contenido de demostración importado a la base local. |
+| `datos/contenido_inicial.json` | Contenido de demostración importado a PostgreSQL. |
 
 Las rutas antiguas `.html` redirigen a las fichas actuales para que los enlaces
 guardados sigan funcionando.
@@ -205,8 +217,9 @@ node --check static/js/interfaz.js
 node --check static/js/biblioteca.js
 ```
 
-Las pruebas de Django crean una base de datos temporal. No necesitan modificar
-la base local ni conectarse a PostgreSQL.
+Las pruebas de Django crean una base de datos temporal de PostgreSQL. El usuario
+de conexión necesita permisos para crear bases de prueba. Comprueba el motor en
+la terminal antes de ejecutarlas.
 
 ## 10. Configuración para publicar
 
@@ -221,17 +234,17 @@ página `/privacidad/` resume el comportamiento de esta versión, pero antes de
 publicar hay que identificar al responsable del tratamiento y facilitar un
 canal real para ejercer solicitudes de privacidad.
 
-SQLite es suficiente para la demostración local. PostgreSQL es opcional y
-requiere instalar `requirements-postgresql.txt`, definir las variables
+PostgreSQL es obligatorio en local y en el alojamiento. `requirements.txt`
+instala Django y el controlador `psycopg`. Define las variables
 `POSTGRES_DB`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, `POSTGRES_HOST` y
-`POSTGRES_PORT`, además de `MODNOTICIAS_BD=postgresql`. Por ejemplo, en
-PowerShell, define las variables para la sesión actual y luego aplica las
-migraciones:
+`POSTGRES_PORT`; `MODNOTICIAS_BD` tiene PostgreSQL como valor predeterminado.
+Por ejemplo, en PowerShell, define las variables para la sesión actual y luego
+aplica las migraciones:
 
 ```powershell
 $env:MODNOTICIAS_BD = "postgresql"
-$env:POSTGRES_DB = "modnoticias"
-$env:POSTGRES_USER = "modnoticias"
+$env:POSTGRES_DB = "modNoticias"
+$env:POSTGRES_USER = "postgres"
 $env:POSTGRES_HOST = "127.0.0.1"
 $env:POSTGRES_PORT = "5432"
 $env:POSTGRES_PASSWORD = Read-Host "Contraseña de PostgreSQL" -MaskInput
@@ -239,5 +252,6 @@ python manage.py migrate
 python manage.py importar_contenido
 ```
 
-Usa una base y un usuario de PostgreSQL creados para este proyecto. SQLite
-continúa intacta hasta que compruebes la migración de datos y decidas cambiarla.
+Usa una base y un usuario de PostgreSQL creados para este proyecto. La aplicación
+no crea ni selecciona una base SQLite como alternativa si faltan variables: se
+detiene y muestra un error de configuración.
