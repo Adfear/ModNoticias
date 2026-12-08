@@ -10,13 +10,16 @@ Python y Django, y utiliza PostgreSQL como único motor de base de datos.
 - Portada con carrusel táctil, fichas relacionadas, favoritos y colecciones.
 - Biblioteca personal sincronizable con cuenta y copias JSON para importar o
   moverla entre dispositivos.
-- Interfaz en español, inglés y gallego y RSS de publicaciones
+- Interfaz en español, inglés y gallego, y RSS de publicaciones.
 - Fichas y artículos con enlaces originales, opción de compartir e impresión a
   PDF desde el navegador.
 
 ## Inicio rápido en Windows
 
 Desde esta carpeta, ejecuta en PowerShell:
+
+El comando `Read-Host -MaskInput` usado para pedir la contraseña requiere
+PowerShell 7.1 o posterior.
 
 ```powershell
 python -m venv .venv
@@ -32,6 +35,7 @@ $env:POSTGRES_PASSWORD = Read-Host "Contraseña de PostgreSQL" -MaskInput
 
 .venv\Scripts\python.exe manage.py shell -c "from django.conf import settings; print(settings.DATABASES['default']['ENGINE'])"
 .venv\Scripts\python.exe manage.py migrate
+# Solo en una base PostgreSQL nueva y vacía para cargar datos de demostración.
 .venv\Scripts\python.exe manage.py importar_contenido
 .venv\Scripts\python.exe manage.py runserver 8002
 ```

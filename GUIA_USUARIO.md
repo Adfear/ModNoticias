@@ -115,9 +115,11 @@ archivo en un lugar privado: contiene tus listas y preferencias de lectura.
 
 La primera sincronización combina los guardados locales del navegador con la
 biblioteca de la cuenta. Después, los cambios se sincronizan mientras hay
-conexión. El estado de sincronización aparece en **Mi espacio**. Si estás sin
-conexión, los cambios quedan en ese dispositivo. Al volver a abrir la web con
-conexión, se combinan con la copia de tu cuenta.
+conexión. El estado de sincronización aparece en **Mi espacio**. Sin conexión,
+los cambios quedan en ese dispositivo, pero no se envían automáticamente al
+reconectar. Si vas a usar la biblioteca sin conexión, descarga antes una copia
+JSON. Después, con conexión, importa esa copia desde **Colecciones** para
+combinarla con la biblioteca de tu cuenta.
 
 En **Mi espacio** también puedes cambiar el correo de recuperación, cerrar la
 sesión y abrir la recuperación de contraseña. En la demo local, el enlace para

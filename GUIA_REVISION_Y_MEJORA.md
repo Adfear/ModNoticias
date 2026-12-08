@@ -4,7 +4,8 @@ Esta guía es para recorrer el código con calma, entender cómo se conectan sus
 
 ## 1. Antes de tocar el proyecto
 
-El servidor visible en `http://127.0.0.1:8002/` siguió mostrando la portada y las fichas después de retirar el archivo local `db.sqlite3`. El proyecto se ha configurado para usar PostgreSQL como único motor de ejecución.
+El proyecto utiliza PostgreSQL como único motor de ejecución. El archivo local
+`db.sqlite3` se retiró; no es necesario para arrancar la aplicación.
 
 Las variables del proceso del servidor no pasan automáticamente a una ventana nueva de PowerShell, y `settings.py` no carga archivos `.env` por sí solo. Una consola nueva debe recibir las variables `POSTGRES_*`; si faltan, Django debe detenerse con un error claro, no crear una SQLite vacía.
 

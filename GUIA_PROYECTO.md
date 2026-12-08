@@ -8,6 +8,8 @@ añade interacciones como el carrusel, el tema visual y la biblioteca.
 
 En Windows, abre PowerShell dentro de la carpeta del proyecto. La primera vez:
 
+El comando `Read-Host -MaskInput` requiere PowerShell 7.1 o posterior.
+
 ```powershell
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
@@ -22,14 +24,16 @@ $env:POSTGRES_PASSWORD = Read-Host "Contraseña de PostgreSQL" -MaskInput
 
 .venv\Scripts\python.exe manage.py shell -c "from django.conf import settings; print(settings.DATABASES['default']['ENGINE'])"
 .venv\Scripts\python.exe manage.py migrate
+# Solo en una base PostgreSQL nueva y vacía para cargar datos de demostración.
 .venv\Scripts\python.exe manage.py importar_contenido
 .venv\Scripts\python.exe manage.py runserver 8002
 ```
 
 La dirección local es `http://127.0.0.1:8002/`. Se puede cambiar `8002` por un
-puerto libre. En otra ocasión basta con activar el entorno virtual o llamar a
-`.venv\Scripts\python.exe` y arrancar el servidor. No vuelvas a importar el
-contenido inicial para cada visita: Django lo guarda en la base de datos.
+puerto libre. En otra ocasión no hace falta reinstalar las dependencias ni
+volver a importar el contenido: configura otra vez las variables de PostgreSQL en la ventana de
+PowerShell que vayas a usar y arranca el servidor. Las variables `$env:` duran
+solo en esa ventana y Django no carga un archivo `.env`.
 
 Para crear el usuario del panel:
 
@@ -217,6 +221,11 @@ node --check static/js/interfaz.js
 node --check static/js/biblioteca.js
 ```
 
+Estos comandos necesitan las variables de PostgreSQL configuradas en la misma
+terminal. Ejecutar `importar_contenido` solo es necesario para cargar los datos
+de demostración en una base nueva; no lo ejecutes sobre una base que ya tenga el
+contenido que quieres conservar.
+
 Las pruebas de Django crean una base de datos temporal de PostgreSQL. El usuario
 de conexión necesita permisos para crear bases de prueba. Comprueba el motor en
 la terminal antes de ejecutarlas.
@@ -249,6 +258,7 @@ $env:POSTGRES_HOST = "127.0.0.1"
 $env:POSTGRES_PORT = "5432"
 $env:POSTGRES_PASSWORD = Read-Host "Contraseña de PostgreSQL" -MaskInput
 python manage.py migrate
+# Solo en una base PostgreSQL nueva y vacía para cargar datos de demostración.
 python manage.py importar_contenido
 ```
 

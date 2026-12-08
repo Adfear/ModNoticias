@@ -3,6 +3,11 @@
 Este manual explica cómo gestionar fichas, traducirlas, revisarlas y publicarlas
 desde el panel de Django.
 
+Los comandos de Django de esta guía requieren que PostgreSQL esté configurado
+en la misma terminal. Consulta el [inicio rápido](README.md#inicio-rápido-en-windows)
+si necesitas preparar el entorno. Las variables configuradas con `$env:` no
+pasan a una ventana nueva de PowerShell.
+
 ## 1. Entrar al panel
 
 1. Arranca la web local, si todavía no está funcionando:
@@ -193,7 +198,9 @@ python manage.py importar_contenido
 ```
 
 El importador no duplica fichas existentes y completa únicamente los campos de
-traducción vacíos. No lo uses como sustituto de la edición en el admin.
+traducción vacíos. Úsalo solo para inicializar una base nueva de demostración;
+no lo ejecutes contra una base con contenido editorial que quieras conservar.
+No lo uses como sustituto de la edición en el admin.
 
 ## 11. Importar una base SQLite antigua a PostgreSQL en Alwaysdata
 
