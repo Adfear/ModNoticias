@@ -1,7 +1,7 @@
 # ModNoticias
 
 Revista web sobre mods, proyectos y cultura de videojuegos. Está construida con
-Python y Django, y guarda los datos localmente en SQLite por defecto.
+Python y Django, y guarda los datos localmente en PostgreSQL por defecto.
 
 ## Funciones
 
@@ -10,7 +10,7 @@ Python y Django, y guarda los datos localmente en SQLite por defecto.
 - Portada con carrusel táctil, fichas relacionadas, favoritos y colecciones.
 - Biblioteca personal sincronizable con cuenta y copias JSON para importar o
   moverla entre dispositivos.
-- Interfaz en español, inglés y gallego, RSS de publicaciones y sitemap público.
+- Interfaz en español, inglés y gallego y RSS de publicaciones
 - Fichas y artículos con enlaces originales, opción de compartir e impresión a
   PDF desde el navegador.
 
@@ -45,16 +45,6 @@ cambia `8002`. Para entrar al panel editorial, crea un administrador con
 python manage.py check
 python manage.py diagnostico_sitio
 python manage.py test noticias --noinput
-```
-
-## Crear el ZIP de entrega
-
-El paquete incluye el código, las guías y los datos de ejemplo. Excluye la base
-SQLite local, el historial Git, los archivos de entorno y los temporales. Para
-regenerarlo:
-
-```powershell
-python scripts/crear_zip_entrega.py
 ```
 
 ## Migrar la SQLite a PostgreSQL
