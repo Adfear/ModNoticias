@@ -69,6 +69,9 @@ de PostgreSQL necesita permiso para crear bases de datos.
 
 ## Importar una SQLite antigua a PostgreSQL
 
+La aplicación inicialmente uso SQLite y se migró a PostgreSQL.
+Dejo el script para quién lo quiera reutilizar. 
+
 La aplicación solo utiliza PostgreSQL. Si necesitas recuperar una base SQLite
 antigua, `python migrar_a_postgresql.py` copia sus datos a una base PostgreSQL
 vacía, aplica las migraciones y valida los recuentos. Instala
