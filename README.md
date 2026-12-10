@@ -58,6 +58,8 @@ panel editorial, crea un administrador con
   errores, datos y comprobaciones.
 - [Guía para revisar y mejorar el código](GUIA_REVISION_Y_MEJORA.md): mapa de
   lectura, flujo de datos, comprobaciones y prioridades de mejora.
+- [Guía de publicación en Alwaysdata](GUIA_ALWAYSData.md): despliegue WSGI,
+  PostgreSQL, HTTPS y archivos estáticos.
 
 ## Comprobación rápida
 
